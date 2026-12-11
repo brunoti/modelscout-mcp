@@ -1,0 +1,863 @@
+{
+ "cursors": {
+  "next": "5",
+  "previous": null
+ },
+ "next": "https://api.sketchfab.com/v3/search?count=5&cursor=5&downloadable=true&q=benchy&type=models",
+ "previous": null,
+ "results": [
+  {
+   "uri": "https://api.sketchfab.com/v3/models/a4d9ebd192ea4fea9c19a8ac45e7818c",
+   "uid": "a4d9ebd192ea4fea9c19a8ac45e7818c",
+   "name": "3D Benchy",
+   "staffpickedAt": null,
+   "viewCount": 875,
+   "likeCount": 2,
+   "animationCount": 0,
+   "viewerUrl": "https://sketchfab.com/3d-models/none-a4d9ebd192ea4fea9c19a8ac45e7818c",
+   "embedUrl": "https://sketchfab.com/models/a4d9ebd192ea4fea9c19a8ac45e7818c/embed",
+   "commentCount": 2,
+   "isDownloadable": true,
+   "publishedAt": "2025-06-08T09:29:22.213146",
+   "tags": [
+    {
+     "name": "benchy",
+     "slug": "benchy",
+     "uri": "https://api.sketchfab.com/v3/tags/benchy"
+    },
+    {
+     "name": "3d",
+     "slug": "3d",
+     "uri": "https://api.sketchfab.com/v3/tags/3d"
+    },
+    {
+     "name": "boat",
+     "slug": "boat",
+     "uri": "https://api.sketchfab.com/v3/tags/boat"
+    }
+   ],
+   "categories": [
+    {
+     "name": "cars-vehicles"
+    }
+   ],
+   "thumbnails": {
+    "images": [
+     {
+      "uid": "84286fdf82db48559c75b4058e61ad95",
+      "size": 834,
+      "width": 64,
+      "url": "https://media.sketchfab.com/models/a4d9ebd192ea4fea9c19a8ac45e7818c/thumbnails/054a89fcc22f4537bf9da046b37a9b13/247daf52123e4ebfa669ae662412182e.jpeg",
+      "height": 36
+     },
+     {
+      "uid": "044a6cb99ab7467b9b11f031bd0e3184",
+      "size": 2437,
+      "width": 256,
+      "url": "https://media.sketchfab.com/models/a4d9ebd192ea4fea9c19a8ac45e7818c/thumbnails/054a89fcc22f4537bf9da046b37a9b13/f31d6aee13ca47c2abad70729fecd7fb.jpeg",
+      "height": 144
+     },
+     {
+      "uid": "654598ddf0bd4960bdd26c5904e16593",
+      "size": 10271,
+      "width": 720,
+      "url": "https://media.sketchfab.com/models/a4d9ebd192ea4fea9c19a8ac45e7818c/thumbnails/054a89fcc22f4537bf9da046b37a9b13/0390988e412c4af382ca5af838de0702.jpeg",
+      "height": 405
+     },
+     {
+      "uid": "c6eb7efd86bb4c90b6b21c9629fed520",
+      "size": 17297,
+      "width": 1024,
+      "url": "https://media.sketchfab.com/models/a4d9ebd192ea4fea9c19a8ac45e7818c/thumbnails/054a89fcc22f4537bf9da046b37a9b13/f4b0455396de4ddbbdc0f15ab79bb5d1.jpeg",
+      "height": 576
+     },
+     {
+      "uid": "bc8762fe7c9d45a6b7e795631c018a47",
+      "size": 50788,
+      "width": 1920,
+      "url": "https://media.sketchfab.com/models/a4d9ebd192ea4fea9c19a8ac45e7818c/thumbnails/054a89fcc22f4537bf9da046b37a9b13/ab9fc8ca853c4f1d8c893fefdc46d847.jpeg",
+      "height": 1080
+     }
+    ]
+   },
+   "user": {
+    "uid": "51b4f3c2a1b1424f96e9ad2bfe15c6df",
+    "username": "jhonaudiskynet",
+    "displayName": "jhonaudiskynet",
+    "profileUrl": "https://sketchfab.com/jhonaudiskynet",
+    "account": "basic",
+    "avatar": {
+     "uri": "https://api.sketchfab.com/v3/avatars/51af6a870cce449eb75b0345feebaebb",
+     "images": [
+      {
+       "size": 5719,
+       "width": 90,
+       "url": "https://media.sketchfab.com/avatars/51af6a870cce449eb75b0345feebaebb/2ef0f894055b4bb69123b2a27fa2d379.jpeg",
+       "height": 90
+      },
+      {
+       "size": 6496,
+       "width": 100,
+       "url": "https://media.sketchfab.com/avatars/51af6a870cce449eb75b0345feebaebb/ab11eedf96374486acb544f71a23b165.jpeg",
+       "height": 100
+      },
+      {
+       "size": 1359,
+       "width": 32,
+       "url": "https://media.sketchfab.com/avatars/51af6a870cce449eb75b0345feebaebb/35f6f9b6c9a14a548ce472582d8a9bb5.jpeg",
+       "height": 32
+      },
+      {
+       "size": 2584,
+       "width": 48,
+       "url": "https://media.sketchfab.com/avatars/51af6a870cce449eb75b0345feebaebb/a8072a51447c4d41ab177b357111b420.jpeg",
+       "height": 48
+      }
+     ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/51b4f3c2a1b1424f96e9ad2bfe15c6df"
+   },
+   "description": "3D Benchy, 3D model",
+   "faceCount": 225706,
+   "createdAt": "2025-06-08T09:27:58.602304",
+   "vertexCount": 112662,
+   "isAgeRestricted": false,
+   "archives": {
+    "glb": {
+     "textureCount": 0,
+     "size": 6137552,
+     "type": "glb",
+     "textureMaxResolution": 0,
+     "faceCount": 225143,
+     "vertexCount": 143045
+    },
+    "gltf": {
+     "textureCount": 0,
+     "size": 3093826,
+     "type": "gltf",
+     "textureMaxResolution": 0,
+     "faceCount": 225143,
+     "vertexCount": 143045
+    },
+    "source": {
+     "textureCount": null,
+     "size": 11285658,
+     "type": "source",
+     "textureMaxResolution": null,
+     "faceCount": null,
+     "vertexCount": null
+    },
+    "usdz": {
+     "textureCount": null,
+     "size": 3894373,
+     "type": "usdz",
+     "textureMaxResolution": null,
+     "faceCount": null,
+     "vertexCount": null
+    }
+   },
+   "license": {
+    "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution"
+   }
+  },
+  {
+   "uri": "https://api.sketchfab.com/v3/models/dab3357a7c5948daa08022e604a0a3e9",
+   "uid": "dab3357a7c5948daa08022e604a0a3e9",
+   "name": "Benchy with octopus",
+   "staffpickedAt": null,
+   "viewCount": 419,
+   "likeCount": 3,
+   "animationCount": 0,
+   "viewerUrl": "https://sketchfab.com/3d-models/none-dab3357a7c5948daa08022e604a0a3e9",
+   "embedUrl": "https://sketchfab.com/models/dab3357a7c5948daa08022e604a0a3e9/embed",
+   "commentCount": 1,
+   "isDownloadable": true,
+   "publishedAt": "2023-06-08T09:53:32.399109",
+   "tags": [
+    {
+     "name": "octopus",
+     "slug": "octopus",
+     "uri": "https://api.sketchfab.com/v3/tags/octopus"
+    },
+    {
+     "name": "3dprinting",
+     "slug": "3dprinting",
+     "uri": "https://api.sketchfab.com/v3/tags/3dprinting"
+    },
+    {
+     "name": "benchy",
+     "slug": "benchy",
+     "uri": "https://api.sketchfab.com/v3/tags/benchy"
+    }
+   ],
+   "categories": [
+    {
+     "name": "animals-pets"
+    }
+   ],
+   "thumbnails": {
+    "images": [
+     {
+      "uid": "94ae171496ff48ae91d0686255240716",
+      "size": 1142,
+      "width": 64,
+      "url": "https://media.sketchfab.com/models/dab3357a7c5948daa08022e604a0a3e9/thumbnails/5fea74c62de44983b6d3b2994c76cb99/64e78543fc884d15b2b8ad2ab7ea753f.jpeg",
+      "height": 36
+     },
+     {
+      "uid": "23ef5ef406414d75955274c0a786f687",
+      "size": 4778,
+      "width": 256,
+      "url": "https://media.sketchfab.com/models/dab3357a7c5948daa08022e604a0a3e9/thumbnails/5fea74c62de44983b6d3b2994c76cb99/101cb3a56ecb48ccbe5a024a51428ba0.jpeg",
+      "height": 144
+     },
+     {
+      "uid": "c84d3c43e25240ceafbe98035becc436",
+      "size": 20412,
+      "width": 720,
+      "url": "https://media.sketchfab.com/models/dab3357a7c5948daa08022e604a0a3e9/thumbnails/5fea74c62de44983b6d3b2994c76cb99/1bdbc0c86c0445e0a3a518176b8b9c56.jpeg",
+      "height": 405
+     },
+     {
+      "uid": "ce9b69ec72b54e91aeb2f4fe0183fd77",
+      "size": 33397,
+      "width": 1024,
+      "url": "https://media.sketchfab.com/models/dab3357a7c5948daa08022e604a0a3e9/thumbnails/5fea74c62de44983b6d3b2994c76cb99/b861d25add2840d4904fc3f548206031.jpeg",
+      "height": 576
+     },
+     {
+      "uid": "c333d6d0944144d2abb60842543717e4",
+      "size": 91622,
+      "width": 1920,
+      "url": "https://media.sketchfab.com/models/dab3357a7c5948daa08022e604a0a3e9/thumbnails/5fea74c62de44983b6d3b2994c76cb99/da981c4f1d40441891314f61a0e8e2c6.jpeg",
+      "height": 1080
+     }
+    ]
+   },
+   "user": {
+    "uid": "4d7e385290754a098dadd30cc2700b2f",
+    "username": "SUNLU3D",
+    "displayName": "SUNLU3D",
+    "profileUrl": "https://sketchfab.com/SUNLU3D",
+    "account": "basic",
+    "avatar": {
+     "uri": "https://api.sketchfab.com/v3/avatars/b0184c59c0c540799dfe849d35aa752a",
+     "images": [
+      {
+       "size": 1871,
+       "width": 100,
+       "url": "https://media.sketchfab.com/avatars/b0184c59c0c540799dfe849d35aa752a/057dcea228c94c1ba2553f87966ec596.jpeg",
+       "height": 100
+      },
+      {
+       "size": 1665,
+       "width": 90,
+       "url": "https://media.sketchfab.com/avatars/b0184c59c0c540799dfe849d35aa752a/3e90551312de4aa1b1f40afe782c07b8.jpeg",
+       "height": 90
+      },
+      {
+       "size": 1034,
+       "width": 48,
+       "url": "https://media.sketchfab.com/avatars/b0184c59c0c540799dfe849d35aa752a/f37184d0cd0a426099bc674a55c5fa91.jpeg",
+       "height": 48
+      },
+      {
+       "size": 865,
+       "width": 32,
+       "url": "https://media.sketchfab.com/avatars/b0184c59c0c540799dfe849d35aa752a/0bde5bd69f944a4eaedde556324de82d.jpeg",
+       "height": 32
+      }
+     ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/4d7e385290754a098dadd30cc2700b2f"
+   },
+   "description": "This Octobenchy was designed by SUNLU. It is a variant of the classic Benchy, which is commonly used for 3D printer testing. This model provides a more stringent test for 3D printers. Note that this model is a print-in-place model that needs NO support. If you want 3D print models as perfect as the ones pictured, please 3D print using SUNLU [3D filament](https://www.sunlu.com/collections/3d-printer-filament): https://www.sunlu.com/",
+   "faceCount": 1298509,
+   "createdAt": "2023-06-07T07:41:57.563893",
+   "vertexCount": 649003,
+   "isAgeRestricted": false,
+   "archives": {
+    "glb": {
+     "textureCount": 0,
+     "size": 34770216,
+     "type": "glb",
+     "textureMaxResolution": 0,
+     "faceCount": 1298509,
+     "vertexCount": 799116
+    },
+    "gltf": {
+     "textureCount": 0,
+     "size": 20918538,
+     "type": "gltf",
+     "textureMaxResolution": 0,
+     "faceCount": 1298509,
+     "vertexCount": 799116
+    },
+    "source": {
+     "textureCount": null,
+     "size": 64925852,
+     "type": "source",
+     "textureMaxResolution": null,
+     "faceCount": null,
+     "vertexCount": null
+    },
+    "usdz": {
+     "textureCount": null,
+     "size": 21966691,
+     "type": "usdz",
+     "textureMaxResolution": null,
+     "faceCount": null,
+     "vertexCount": null
+    }
+   },
+   "license": {
+    "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution"
+   }
+  },
+  {
+   "uri": "https://api.sketchfab.com/v3/models/0d70800554614a668bc3e9c2b60f4a86",
+   "uid": "0d70800554614a668bc3e9c2b60f4a86",
+   "name": "Smartphone Photo Studio For #3D Benchy And Stuff",
+   "staffpickedAt": null,
+   "viewCount": 5413,
+   "likeCount": 8,
+   "animationCount": 0,
+   "viewerUrl": "https://sketchfab.com/3d-models/none-0d70800554614a668bc3e9c2b60f4a86",
+   "embedUrl": "https://sketchfab.com/models/0d70800554614a668bc3e9c2b60f4a86/embed",
+   "commentCount": 0,
+   "isDownloadable": true,
+   "publishedAt": "2015-10-30T20:16:44",
+   "tags": [
+    {
+     "name": "studio",
+     "slug": "studio",
+     "uri": "https://api.sketchfab.com/v3/tags/studio"
+    },
+    {
+     "name": "illumination",
+     "slug": "illumination",
+     "uri": "https://api.sketchfab.com/v3/tags/illumination"
+    },
+    {
+     "name": "smartphone",
+     "slug": "smartphone",
+     "uri": "https://api.sketchfab.com/v3/tags/smartphone"
+    },
+    {
+     "name": "flashlight",
+     "slug": "flashlight",
+     "uri": "https://api.sketchfab.com/v3/tags/flashlight"
+    },
+    {
+     "name": "phone",
+     "slug": "phone",
+     "uri": "https://api.sketchfab.com/v3/tags/phone"
+    },
+    {
+     "name": "camera",
+     "slug": "camera",
+     "uri": "https://api.sketchfab.com/v3/tags/camera"
+    },
+    {
+     "name": "turntable",
+     "slug": "turntable",
+     "uri": "https://api.sketchfab.com/v3/tags/turntable"
+    },
+    {
+     "name": "mobilephone",
+     "slug": "mobilephone",
+     "uri": "https://api.sketchfab.com/v3/tags/mobilephone"
+    },
+    {
+     "name": "photostudio",
+     "slug": "photostudio",
+     "uri": "https://api.sketchfab.com/v3/tags/photostudio"
+    },
+    {
+     "name": "3dbenchy",
+     "slug": "3dbenchy",
+     "uri": "https://api.sketchfab.com/v3/tags/3dbenchy"
+    },
+    {
+     "name": "softbox",
+     "slug": "softbox",
+     "uri": "https://api.sketchfab.com/v3/tags/softbox"
+    },
+    {
+     "name": "photoscan",
+     "slug": "photoscan",
+     "uri": "https://api.sketchfab.com/v3/tags/photoscan"
+    },
+    {
+     "name": "mobile",
+     "slug": "mobile",
+     "uri": "https://api.sketchfab.com/v3/tags/mobile"
+    }
+   ],
+   "categories": [
+    {
+     "name": "electronics-gadgets"
+    },
+    {
+     "name": "science-technology"
+    }
+   ],
+   "thumbnails": {
+    "images": [
+     {
+      "uid": "e31bd047f3ed4625bca062c5a82c122c",
+      "size": 1033,
+      "width": 50,
+      "url": "https://media.sketchfab.com/models/0d70800554614a668bc3e9c2b60f4a86/thumbnails/4b28ed1d48564e6e9b481ea69a8e0d87/50x50.jpeg",
+      "height": 50
+     },
+     {
+      "uid": "3fa87d899a9b43b9830599696f01de2d",
+      "size": 2194,
+      "width": 100,
+      "url": "https://media.sketchfab.com/models/0d70800554614a668bc3e9c2b60f4a86/thumbnails/4b28ed1d48564e6e9b481ea69a8e0d87/100x100.jpeg",
+      "height": 100
+     },
+     {
+      "uid": "7747c8f4652b4e99bd41e3df37650669",
+      "size": 5040,
+      "width": 200,
+      "url": "https://media.sketchfab.com/models/0d70800554614a668bc3e9c2b60f4a86/thumbnails/4b28ed1d48564e6e9b481ea69a8e0d87/200x200.jpeg",
+      "height": 200
+     },
+     {
+      "uid": "6e389fa97c30449ba2b802a3938f328b",
+      "size": 9259,
+      "width": 448,
+      "url": "https://media.sketchfab.com/models/0d70800554614a668bc3e9c2b60f4a86/thumbnails/4b28ed1d48564e6e9b481ea69a8e0d87/448x252.jpeg",
+      "height": 252
+     },
+     {
+      "uid": "61481d5d3b81449690c7e5689809cf15",
+      "size": 14566,
+      "width": 640,
+      "url": "https://media.sketchfab.com/models/0d70800554614a668bc3e9c2b60f4a86/thumbnails/4b28ed1d48564e6e9b481ea69a8e0d87/640x360.jpeg",
+      "height": 360
+     },
+     {
+      "uid": "ebb43cf35a684b4ca49148e220bde9e8",
+      "size": 21410,
+      "width": 864,
+      "url": "https://media.sketchfab.com/models/0d70800554614a668bc3e9c2b60f4a86/thumbnails/4b28ed1d48564e6e9b481ea69a8e0d87/864x486.jpeg",
+      "height": 486
+     },
+     {
+      "uid": "5be8e81f6f4a48328891605929a9e42b",
+      "size": 26522,
+      "width": 1024,
+      "url": "https://media.sketchfab.com/models/0d70800554614a668bc3e9c2b60f4a86/thumbnails/4b28ed1d48564e6e9b481ea69a8e0d87/1024x576.jpeg",
+      "height": 576
+     }
+    ]
+   },
+   "user": {
+    "uid": "b70777f70ba041d895d5480373f3035e",
+    "username": "creativetools",
+    "displayName": "CreativeTools",
+    "profileUrl": "https://sketchfab.com/creativetools",
+    "account": "basic",
+    "avatar": {
+     "uri": "https://api.sketchfab.com/v3/avatars/2f426a407a8a4e7fbdfd13f659d9d185",
+     "images": [
+      {
+       "size": 1214,
+       "width": 100,
+       "url": "https://media.sketchfab.com/avatars/2f426a407a8a4e7fbdfd13f659d9d185/f1fe79fbfebc47608226c9592612ab78.jpeg",
+       "height": 100
+      },
+      {
+       "size": 1119,
+       "width": 90,
+       "url": "https://media.sketchfab.com/avatars/2f426a407a8a4e7fbdfd13f659d9d185/646b2c6ab3c946cfb368f4da45dca44c.jpeg",
+       "height": 90
+      },
+      {
+       "size": 578,
+       "width": 48,
+       "url": "https://media.sketchfab.com/avatars/2f426a407a8a4e7fbdfd13f659d9d185/ae0aa29a9d3a43d88139a91513338625.jpeg",
+       "height": 48
+      },
+      {
+       "size": 454,
+       "width": 32,
+       "url": "https://media.sketchfab.com/avatars/2f426a407a8a4e7fbdfd13f659d9d185/0cd7daad05f740dd8badb2b3354a0ca4.jpeg",
+       "height": 32
+      }
+     ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/b70777f70ba041d895d5480373f3035e"
+   },
+   "description": "This 3D-printable camera rig for smartphones is designed to create a repeatable way to photograph #3DBenchy models at fixed angle positions. An included turntable attachment makes it is also possible to record 360\u00b0 videos.\n\nPlease watch the video for assembly instructions and demonstration:\n - https://youtu.be/hlATeBRlB9E",
+   "faceCount": 727875,
+   "createdAt": "2015-10-30T20:09:41",
+   "vertexCount": 363909,
+   "isAgeRestricted": false,
+   "archives": {
+    "glb": {
+     "textureCount": 0,
+     "size": 54189368,
+     "type": "glb",
+     "textureMaxResolution": 0,
+     "faceCount": 727873,
+     "vertexCount": 1401690
+    },
+    "gltf": {
+     "textureCount": 0,
+     "size": 16855053,
+     "type": "gltf",
+     "textureMaxResolution": 0,
+     "faceCount": 727873,
+     "vertexCount": 1401690
+    },
+    "source": {
+     "textureCount": null,
+     "size": 25855550,
+     "type": "source",
+     "textureMaxResolution": null,
+     "faceCount": null,
+     "vertexCount": null
+    },
+    "usdz": {
+     "textureCount": null,
+     "size": 34582202,
+     "type": "usdz",
+     "textureMaxResolution": null,
+     "faceCount": null,
+     "vertexCount": null
+    }
+   },
+   "license": {
+    "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution"
+   }
+  },
+  {
+   "uri": "https://api.sketchfab.com/v3/models/0e0f295262be4c3d81af56e8f521daaf",
+   "uid": "0e0f295262be4c3d81af56e8f521daaf",
+   "name": "OpenScan Benchy - OS Classic + Daheng 21mpx",
+   "staffpickedAt": null,
+   "viewCount": 1082,
+   "likeCount": 4,
+   "animationCount": 0,
+   "viewerUrl": "https://sketchfab.com/3d-models/none-0e0f295262be4c3d81af56e8f521daaf",
+   "embedUrl": "https://sketchfab.com/models/0e0f295262be4c3d81af56e8f521daaf/embed",
+   "commentCount": 0,
+   "isDownloadable": true,
+   "publishedAt": "2024-04-26T09:32:58.167345",
+   "tags": [
+    {
+     "name": "diy",
+     "slug": "diy",
+     "uri": "https://api.sketchfab.com/v3/tags/diy"
+    },
+    {
+     "name": "opensource",
+     "slug": "opensource",
+     "uri": "https://api.sketchfab.com/v3/tags/opensource"
+    },
+    {
+     "name": "photogrammetry",
+     "slug": "photogrammetry",
+     "uri": "https://api.sketchfab.com/v3/tags/photogrammetry"
+    },
+    {
+     "name": "openscan",
+     "slug": "openscan",
+     "uri": "https://api.sketchfab.com/v3/tags/openscan"
+    },
+    {
+     "name": "openscanbenchy",
+     "slug": "openscanbenchy",
+     "uri": "https://api.sketchfab.com/v3/tags/openscanbenchy"
+    }
+   ],
+   "categories": [
+    {
+     "name": "art-abstract"
+    }
+   ],
+   "thumbnails": {
+    "images": [
+     {
+      "uid": "f9820b91cf1d418f82bec90a03459fcb",
+      "size": 1067,
+      "width": 64,
+      "url": "https://media.sketchfab.com/models/0e0f295262be4c3d81af56e8f521daaf/thumbnails/1da8a43eca1e4777932b304bd2be9446/efa4e430737741a18e64ab2de2746547.jpeg",
+      "height": 36
+     },
+     {
+      "uid": "4100f4cf5cf143ecaf3066c0e63909b8",
+      "size": 4838,
+      "width": 256,
+      "url": "https://media.sketchfab.com/models/0e0f295262be4c3d81af56e8f521daaf/thumbnails/1da8a43eca1e4777932b304bd2be9446/1e53367891824d23a4dd046c120c0754.jpeg",
+      "height": 144
+     },
+     {
+      "uid": "74c1ee0572f144a5b86bf86fbfe6de4d",
+      "size": 23168,
+      "width": 720,
+      "url": "https://media.sketchfab.com/models/0e0f295262be4c3d81af56e8f521daaf/thumbnails/1da8a43eca1e4777932b304bd2be9446/db5d67b6523647458d738d8786c2befd.jpeg",
+      "height": 405
+     },
+     {
+      "uid": "7242c1df2c974b54a710873d2583c68c",
+      "size": 40888,
+      "width": 1024,
+      "url": "https://media.sketchfab.com/models/0e0f295262be4c3d81af56e8f521daaf/thumbnails/1da8a43eca1e4777932b304bd2be9446/cf55416ad4a64f29bcc722216d72b9cc.jpeg",
+      "height": 576
+     },
+     {
+      "uid": "331d1802f4584f37bc8eb94eb086016f",
+      "size": 127667,
+      "width": 1920,
+      "url": "https://media.sketchfab.com/models/0e0f295262be4c3d81af56e8f521daaf/thumbnails/1da8a43eca1e4777932b304bd2be9446/308d3abb14f749c1982ee91c454ebdff.jpeg",
+      "height": 1080
+     }
+    ]
+   },
+   "user": {
+    "uid": "73fb7c275a6747c5ab57585523bb6456",
+    "username": "openscan",
+    "displayName": "OpenScan",
+    "profileUrl": "https://sketchfab.com/openscan",
+    "account": "basic",
+    "avatar": {
+     "uri": "https://api.sketchfab.com/v3/avatars/7d9b7806512e4e5aab47cc11d97e52ce",
+     "images": [
+      {
+       "size": 2928,
+       "width": 100,
+       "url": "https://media.sketchfab.com/avatars/7d9b7806512e4e5aab47cc11d97e52ce/2eecf83d13d443379bbca991f13a1aab.jpeg",
+       "height": 100
+      },
+      {
+       "size": 2517,
+       "width": 90,
+       "url": "https://media.sketchfab.com/avatars/7d9b7806512e4e5aab47cc11d97e52ce/ba162ac13c1e491f86601fa87460fd14.jpeg",
+       "height": 90
+      },
+      {
+       "size": 1027,
+       "width": 48,
+       "url": "https://media.sketchfab.com/avatars/7d9b7806512e4e5aab47cc11d97e52ce/940d00e3341b4a2abc326205c097d0fb.jpeg",
+       "height": 48
+      },
+      {
+       "size": 666,
+       "width": 32,
+       "url": "https://media.sketchfab.com/avatars/7d9b7806512e4e5aab47cc11d97e52ce/37fce3baf2b14387aac1dcb134fba497.jpeg",
+       "height": 32
+      }
+     ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/73fb7c275a6747c5ab57585523bb6456"
+   },
+   "description": "We are aiming to create a public collection of scans of the same challenging object scanned with various 3D scanners. \n\nThis one was done with the OpenScan Classic and a 21mpx industrial camera Daheng MER2-2000-19U3C. Processing was done with Agisoft Metashape\n\nThe result had to be reduced to 4 Mio. Polygons, but still shows great detail of all the layer lines and 3d printing artifacts. See the projects documentation on GitHub and on our page and feel free to reach out if you want to participate in the scanning experiment! https://www.openscan.eu/pages/openscan-benchy https://github.com/OpenScanEu/OpenScanBenchy/blob/main/README.md",
+   "faceCount": 4003616,
+   "createdAt": "2024-04-26T08:48:43.407345",
+   "vertexCount": 2003609,
+   "isAgeRestricted": false,
+   "archives": {
+    "glb": {
+     "textureCount": 0,
+     "size": 110694672,
+     "type": "glb",
+     "textureMaxResolution": 0,
+     "faceCount": 4006731,
+     "vertexCount": 2607734
+    },
+    "gltf": {
+     "textureCount": 0,
+     "size": 67018975,
+     "type": "gltf",
+     "textureMaxResolution": 0,
+     "faceCount": 4006731,
+     "vertexCount": 2607734
+    },
+    "source": {
+     "textureCount": null,
+     "size": 82009314,
+     "type": "source",
+     "textureMaxResolution": null,
+     "faceCount": null,
+     "vertexCount": null
+    },
+    "usdz": {
+     "textureCount": null,
+     "size": 73972947,
+     "type": "usdz",
+     "textureMaxResolution": null,
+     "faceCount": null,
+     "vertexCount": null
+    }
+   },
+   "license": {
+    "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution"
+   }
+  },
+  {
+   "uri": "https://api.sketchfab.com/v3/models/b5b68065703a4b2fbb022dbfb8095055",
+   "uid": "b5b68065703a4b2fbb022dbfb8095055",
+   "name": "Benchy Egg",
+   "staffpickedAt": null,
+   "viewCount": 9,
+   "likeCount": 0,
+   "animationCount": 0,
+   "viewerUrl": "https://sketchfab.com/3d-models/none-b5b68065703a4b2fbb022dbfb8095055",
+   "embedUrl": "https://sketchfab.com/models/b5b68065703a4b2fbb022dbfb8095055/embed",
+   "commentCount": 0,
+   "isDownloadable": true,
+   "publishedAt": "2026-09-01T21:55:30.029122",
+   "tags": [
+    {
+     "name": "egg",
+     "slug": "egg",
+     "uri": "https://api.sketchfab.com/v3/tags/egg"
+    },
+    {
+     "name": "benchy",
+     "slug": "benchy",
+     "uri": "https://api.sketchfab.com/v3/tags/benchy"
+    },
+    {
+     "name": "print-in-place",
+     "slug": "print-in-place",
+     "uri": "https://api.sketchfab.com/v3/tags/print-in-place"
+    },
+    {
+     "name": "benchie",
+     "slug": "benchie",
+     "uri": "https://api.sketchfab.com/v3/tags/benchie"
+    }
+   ],
+   "categories": [],
+   "thumbnails": {
+    "images": [
+     {
+      "uid": "79ab415ca91d4bdd89574954a77b3676",
+      "size": 804,
+      "width": 64,
+      "url": "https://media.sketchfab.com/models/b5b68065703a4b2fbb022dbfb8095055/thumbnails/e6bf2da75889473faad5396743e1915d/7a9aa01110fa48ab9e6ebeb8ceec2ced.jpeg",
+      "height": 36
+     },
+     {
+      "uid": "4bb67bac45ad4eb4a0f3b2993cf97aa4",
+      "size": 2090,
+      "width": 256,
+      "url": "https://media.sketchfab.com/models/b5b68065703a4b2fbb022dbfb8095055/thumbnails/e6bf2da75889473faad5396743e1915d/da131dbd74db4c7db6d79a97e71cbb52.jpeg",
+      "height": 144
+     },
+     {
+      "uid": "8b9051a3e5494fa58f9a8f3e00a660d2",
+      "size": 8345,
+      "width": 720,
+      "url": "https://media.sketchfab.com/models/b5b68065703a4b2fbb022dbfb8095055/thumbnails/e6bf2da75889473faad5396743e1915d/82ef218c1b6549169c3dab23732296b2.jpeg",
+      "height": 405
+     },
+     {
+      "uid": "8587102a2a07452a8880d73b6385d2fe",
+      "size": 14618,
+      "width": 1024,
+      "url": "https://media.sketchfab.com/models/b5b68065703a4b2fbb022dbfb8095055/thumbnails/e6bf2da75889473faad5396743e1915d/2c18c8c8a59941d58a40682b7301abcb.jpeg",
+      "height": 576
+     },
+     {
+      "uid": "6fd9f6ae08bb4e1ba4dedd8ecaa18cb3",
+      "size": 44753,
+      "width": 1920,
+      "url": "https://media.sketchfab.com/models/b5b68065703a4b2fbb022dbfb8095055/thumbnails/e6bf2da75889473faad5396743e1915d/89e4e97e47da412ebaf1426f7290fd8f.jpeg",
+      "height": 1080
+     }
+    ]
+   },
+   "user": {
+    "uid": "a6f235a8ab754eb497d0c6716c866e63",
+    "username": "insanepainbringer",
+    "displayName": "insanepainbringer",
+    "profileUrl": "https://sketchfab.com/insanepainbringer",
+    "account": "basic",
+    "avatar": {
+     "uri": "https://api.sketchfab.com/v3/avatars/51af6a870cce449eb75b0345feebaebb",
+     "images": [
+      {
+       "size": 5719,
+       "width": 90,
+       "url": "https://media.sketchfab.com/avatars/51af6a870cce449eb75b0345feebaebb/2ef0f894055b4bb69123b2a27fa2d379.jpeg",
+       "height": 90
+      },
+      {
+       "size": 6496,
+       "width": 100,
+       "url": "https://media.sketchfab.com/avatars/51af6a870cce449eb75b0345feebaebb/ab11eedf96374486acb544f71a23b165.jpeg",
+       "height": 100
+      },
+      {
+       "size": 1359,
+       "width": 32,
+       "url": "https://media.sketchfab.com/avatars/51af6a870cce449eb75b0345feebaebb/35f6f9b6c9a14a548ce472582d8a9bb5.jpeg",
+       "height": 32
+      },
+      {
+       "size": 2584,
+       "width": 48,
+       "url": "https://media.sketchfab.com/avatars/51af6a870cce449eb75b0345feebaebb/a8072a51447c4d41ab177b357111b420.jpeg",
+       "height": 48
+      }
+     ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/a6f235a8ab754eb497d0c6716c866e63"
+   },
+   "description": "An egg that will hold a Benchy",
+   "faceCount": 35763,
+   "createdAt": "2026-09-01T21:52:12.756154",
+   "vertexCount": 17876,
+   "isAgeRestricted": false,
+   "archives": {
+    "glb": {
+     "textureCount": 0,
+     "size": 911840,
+     "type": "glb",
+     "textureMaxResolution": 0,
+     "faceCount": 35759,
+     "vertexCount": 20049
+    },
+    "gltf": {
+     "textureCount": 0,
+     "size": 548095,
+     "type": "gltf",
+     "textureMaxResolution": 0,
+     "faceCount": 35759,
+     "vertexCount": 20049
+    },
+    "source": {
+     "textureCount": null,
+     "size": 1788512,
+     "type": "source",
+     "textureMaxResolution": null,
+     "faceCount": null,
+     "vertexCount": null
+    },
+    "usdz": {
+     "textureCount": null,
+     "size": 575503,
+     "type": "usdz",
+     "textureMaxResolution": null,
+     "faceCount": null,
+     "vertexCount": null
+    }
+   },
+   "license": {
+    "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution"
+   }
+  }
+ ]
+}

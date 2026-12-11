@@ -1,0 +1,94 @@
+{
+  "data": {
+    "result": {
+      "totalCount": 3928,
+      "items": [
+        {
+          "id": "3161",
+          "name": "3D BENCHY",
+          "slug": "3d-benchy",
+          "likesCount": 23109,
+          "downloadCount": 612375,
+          "user": {
+            "handle": "Prusa3D",
+            "publicUsername": "Prusa Research"
+          },
+          "image": {
+            "filePath": "media/prints/3161/images/20206_70fde6a0-6da1-4522-ba46-25f1bece7199/benchy.jpg"
+          },
+          "license": {
+            "name": "Creative Commons — Public Domain"
+          }
+        },
+        {
+          "id": "1192178",
+          "name": "All Terrain Assault Benchy",
+          "slug": "all-terrain-assault-benchy",
+          "likesCount": 2462,
+          "downloadCount": 8681,
+          "user": {
+            "handle": "soozafone",
+            "publicUsername": "soozafone"
+          },
+          "image": {
+            "filePath": "media/prints/1192178/images/8960591_c320f4d9-30fe-4592-bf98-82b3f83d956e_c522336c-e156-433d-9a44-46388b0036d9/img_1899.jpeg"
+          },
+          "license": {
+            "name": "Creative Commons — Attribution"
+          }
+        },
+        {
+          "id": "1145782",
+          "name": "OpenVessel: The Open-Source Test Print Boat (Not a benchy though)",
+          "slug": "openvessel-the-open-source-test-print-boat-not-a-b",
+          "likesCount": 394,
+          "downloadCount": 23860,
+          "user": {
+            "handle": "Lite",
+            "publicUsername": "Lite"
+          },
+          "image": {
+            "filePath": "media/prints/1145782/images/8649281_2e3c5921-702f-47e6-9846-c9bd06ebf62f_5e6d3917-abd1-48a6-9b6d-58699d0b4d33/screenshot-2025-01-12-at-114729-am.png"
+          },
+          "license": {
+            "name": "Creative Commons — Attribution"
+          }
+        },
+        {
+          "id": "403920",
+          "name": "Blocky Benchy",
+          "slug": "blocky-benchy",
+          "likesCount": 2217,
+          "downloadCount": 12995,
+          "user": {
+            "handle": "Utku",
+            "publicUsername": "Utku"
+          },
+          "image": {
+            "filePath": "media/prints/403920/images/3390438_f6a4c39d-1fa9-4aa4-9c3e-6f4dc968b26d/whatsapp-image-2023-02-24-at-13fgdfg4053.jpeg"
+          },
+          "license": {
+            "name": "Creative Commons — Attribution  — Noncommercial  —  Share Alike"
+          }
+        },
+        {
+          "id": "1207050",
+          "name": "Benchy Benchy",
+          "slug": "benchy-benchy",
+          "likesCount": 186,
+          "downloadCount": 12575,
+          "user": {
+            "handle": "guigsy109_2216626",
+            "publicUsername": "guigsy109"
+          },
+          "image": {
+            "filePath": "media/prints/1207050/images/9065472_783114a7-9901-4e9f-bc30-0aee200b237e_9e4c64fb-c1c9-4a14-a09c-caae91831f00/20250225_151226.jpg"
+          },
+          "license": {
+            "name": "Creative Commons — Public Domain"
+          }
+        }
+      ]
+    }
+  }
+}

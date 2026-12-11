@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="csrf-token" content="IjQ1MjNhNGI1NGJiMWY3MDIyZDUzNjNkYjBmMTU3ZmU0NGY5Nzk3Yjki.axtezA.YN9AGHA3ZrzlSVZ6nJwbyHj0OWw">
+    <title>
+    
+        Browse Items - Pinshape
+    
+</title>
+    
+    <!-- Google Analytics - Loaded conditionally after consent -->
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <!-- Consent-based loading managed by pinshape-prefs-bar.js -->
+    <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q195HQXR13"></script> -->
+    <!-- <script src="/static/js/gtag-init.js?v=52be371790"></script> -->
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico?v=b96809bfa3">
+    <link rel="shortcut icon" type="image/x-icon" href="/static/favicon.ico?v=b96809bfa3">
+    <link rel="icon" type="image/png" sizes="32x32" href="/static/favicon-32x32.png?v=662ab1d236">
+    <link rel="apple-touch-icon" href="/static/apple-touch-icon.png?v=0fb83b8554">
+    
+    <!-- Bootstrap CSS for quick styling -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link href="/static/css/pinshape-base.css?v=e91c9f794a" rel="stylesheet">
+    <link href="/static/css/pinshape-components.css?v=a4f4775890" rel="stylesheet">
+    <link href="/static/css/pinshape-items.css?v=dcbd0e8134" rel="stylesheet">
+    <link href="/static/css/pinshape-interactions.css?v=3083e08229" rel="stylesheet">
+    <link href="/static/css/collections.css?v=c4336b0236" rel="stylesheet">
+    <link href="/static/css/critical-layout.css?v=1499389815" rel="stylesheet">
+    <link href="/static/css/moderation-dropdown.css?v=5217e26b3f" rel="stylesheet">
+    <link href="/static/css/item-widget.css?v=98dc8cd0d1" rel="stylesheet">
+    <link href="/static/css/pinshape-prefs-bar.css?v=80725cd294" rel="stylesheet">
+
+    
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container">
+            <!-- Mobile first row: Logo and User Menu -->
+            <div class="d-flex w-100 justify-content-between align-items-center d-lg-none">
+                <a class="navbar-brand" href="/index">
+                    <div class="pinshape-logo" aria-label="Pinshape">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="35 115 149 42" version="1.1">
+                            <path fill="#46a3d8" d="m 47.825596,153.92574 c -0.829837,-0.13856 -2.481378,-0.63845 -3.380768,-1.0233 l -0.879926,-0.37651 v -4.70574 -4.70573 l 1.157798,0.98032 c 0.636788,0.53917 1.54208,1.20486 2.01176,1.4793 2.340756,1.36776 5.837926,1.93118 8.501038,1.36957 3.568297,-0.7525 6.754087,-3.2616 8.418362,-6.63024 2.55006,-5.16154 1.467256,-11.05443 -2.73897,-14.90615 -4.636759,-4.24596 -11.606952,-4.22436 -16.223971,0.0503 -2.00186,1.85341 -3.11645,3.63827 -3.859857,6.18102 -0.247893,0.84789 -0.315507,2.51096 -0.402935,9.91074 l -0.105057,8.89188 -1.574604,-1.58169 c -4.62087,-4.64168 -7.495996,-11.31559 -7.158546,-16.61683 0.504465,-7.92501 7.877138,-14.31997 17.06929,-14.80569 4.911219,-0.25952 11.47425,1.31759 17.104138,4.11015 3.254937,1.61453 5.483187,3.16101 7.310812,5.07396 3.375087,3.53267 3.923403,6.70795 1.880845,10.89191 -3.881464,7.95076 -17.192885,16.65844 -25.246918,16.51529 -0.780655,-0.0139 -1.627776,-0.06 -1.882491,-0.10256 z m 35.607165,-12.97847 0.05299,-6.6226 0.497977,-1.06254 c 0.636242,-1.35756 2.083607,-2.80493 3.441166,-3.44117 0.920131,-0.43123 1.298409,-0.49787 2.822392,-0.4972 1.548858,6.8e-4 1.885959,0.0626 2.811683,0.51657 1.399709,0.68639 2.955294,2.37137 3.492712,3.78325 0.29706,0.78043 0.40789,1.47425 0.40789,2.55356 0,2.16213 -0.504688,3.36654 -2.064155,4.926 -1.63784,1.63784 -2.784613,2.08958 -5.018625,1.97692 -1.775098,-0.0895 -2.801655,-0.4834 -4.054351,-1.55566 l -0.762085,-0.65232 v 3.3489 3.34889 h -0.840289 -0.840289 z m 8.22466,0.23573 c 1.829968,-0.54344 3.329392,-2.42673 3.537502,-4.44313 0.21182,-2.05233 -0.921595,-4.19353 -2.747035,-5.18959 -0.826459,-0.45095 -1.217763,-0.54509 -2.293228,-0.55169 -1.097979,-0.007 -1.447887,0.0757 -2.282908,0.53812 -1.602415,0.88731 -2.601477,2.40625 -2.764391,4.20289 -0.170246,1.8775 0.568804,3.5556 2.070297,4.70085 1.313074,1.00153 2.785711,1.24563 4.479763,0.74255 z m 61.426499,-0.0399 c 0.0577,-6.23155 0.0741,-6.48367 0.4872,-7.5125 0.55817,-1.39004 1.93866,-2.88121 3.40183,-3.67457 1.09592,-0.59422 1.27551,-0.63306 2.9274,-0.63306 1.51853,0 1.90402,0.0676 2.81116,0.49284 1.47191,0.69 2.63458,1.8283 3.34833,3.27814 0.55807,1.1336 0.60205,1.35879 0.60205,3.08318 0,1.72796 -0.0432,1.94807 -0.60772,3.09472 -0.68249,1.38633 -1.93994,2.64207 -3.33238,3.32785 -0.74065,0.36476 -1.16318,0.43159 -2.72881,0.43159 -1.64035,0 -1.96915,-0.0575 -2.87134,-0.50219 -0.56038,-0.2762 -1.28789,-0.7491 -1.6167,-1.05088 l -0.59784,-0.54869 -0.0505,3.27385 -0.0505,3.27385 -0.89092,0.0569 -0.89092,0.0569 z m 8.99362,-0.2188 c 3.33541,-1.7016 3.91904,-6.03612 1.16021,-8.61668 -0.88561,-0.82839 -2.26231,-1.41004 -3.3374,-1.41004 -1.60994,0 -3.46439,1.15254 -4.38668,2.72632 -0.73987,1.26248 -0.83071,3.34549 -0.20547,4.7112 0.67283,1.46966 1.77722,2.46187 3.29422,2.95961 0.77938,0.25573 2.63562,0.0579 3.47512,-0.37041 z m -112.124016,2.80239 c -5.855106,-2.08615 -8.196782,-9.05668 -4.784579,-14.24236 1.886977,-2.86772 4.687591,-4.29616 8.02883,-4.09505 2.762133,0.16626 5.031415,1.3935 6.712906,3.63038 3.614192,4.80793 1.930557,11.65546 -3.50211,14.24346 -1.366013,0.65074 -1.570223,0.69422 -3.488668,0.74282 -1.585967,0.0402 -2.243602,-0.0217 -2.966379,-0.27925 z m 68.232886,-0.67595 c -1.65329,-0.44517 -2.89594,-1.80802 -3.07189,-3.36904 l -0.0923,-0.81848 h 0.95033 c 0.92249,0 0.95033,0.0156 0.95033,0.53076 0,0.97158 1.22972,2.06271 2.32471,2.06271 0.74955,0 1.73623,-0.54609 2.03677,-1.12727 0.14834,-0.28686 0.26971,-0.86748 0.26971,-1.29028 0,-1.10881 -0.79125,-1.84229 -2.56715,-2.37971 -2.24721,-0.68005 -3.13573,-1.51 -3.43863,-3.21195 -0.37646,-2.11526 1.52511,-4.20248 3.83832,-4.21306 1.7605,-0.008 3.64944,1.56716 3.64944,3.04332 0,0.44328 -0.0569,0.47231 -0.92624,0.47231 -0.8096,0 -0.92623,-0.0477 -0.92623,-0.37891 0,-0.54175 -0.77565,-1.24328 -1.53141,-1.38506 -0.8895,-0.16687 -1.7549,0.30675 -2.10899,1.15422 -0.5655,1.35343 0.0908,2.17507 2.33405,2.92215 2.53042,0.8427 3.52932,2.01134 3.52932,4.12905 0,0.8787 -0.10222,1.24235 -0.54584,1.94187 -0.64258,1.01323 -1.62971,1.71303 -2.78862,1.97692 -0.98537,0.22437 -0.81083,0.22988 -1.88572,-0.0596 z m 24.10069,-0.36083 c -2.01545,-0.82913 -3.45163,-2.37954 -4.08282,-4.40756 -1.04927,-3.3713 0.44437,-6.78425 3.72706,-8.5163 0.71591,-0.37774 1.09558,-0.44007 2.68894,-0.44146 1.72382,-0.001 1.94289,0.0415 3.09082,0.6061 1.38717,0.68232 2.62347,1.91958 3.32067,3.32323 0.41972,0.84503 0.44249,1.08699 0.49834,5.29577 l 0.0585,4.41028 -0.89213,-0.057 -0.89214,-0.057 v -0.97287 c 0,-0.53509 -0.0289,-0.97273 -0.0642,-0.97255 -0.0353,1.8e-4 -0.43985,0.33099 -0.89899,0.73514 -1.70095,1.49723 -4.41566,1.93387 -6.55407,1.05415 z m 4.57504,-1.7528 c 0.99185,-0.50601 2.16389,-1.81382 2.56369,-2.86068 0.41101,-1.07622 0.33251,-3.24832 -0.15354,-4.24813 -1.48981,-3.0646 -5.32283,-3.82031 -7.85043,-1.54778 -1.31845,1.1854 -1.78132,2.34306 -1.67452,4.18802 0.0966,1.66796 0.6074,2.70868 1.85284,3.77473 1.4316,1.2254 3.64732,1.51756 5.26196,0.69384 z m 26.37603,2.02393 c -1.7555,-0.57519 -3.49717,-2.06468 -4.38424,-3.74942 -0.48426,-0.91973 -0.52475,-1.15424 -0.52398,-3.03449 7.2e-4,-1.78637 0.0568,-2.15197 0.45493,-2.96396 0.58704,-1.19741 2.35059,-2.96673 3.43531,-3.44655 4.30519,-1.90439 9.39034,1.09094 9.6865,5.7057 l 0.0868,1.35318 h -5.97652 -5.97652 l 0.11056,0.68129 c 0.16344,1.00716 1.02403,2.26081 2.02362,2.94787 2.34074,1.60888 5.45669,1.10504 7.03771,-1.13798 0.55002,-0.78031 0.62795,-0.82395 1.47136,-0.82395 0.48981,0 0.88979,0.0625 0.88884,0.13893 -0.005,0.38328 -1.16465,2.09052 -1.8264,2.68837 -1.36377,1.23209 -2.48954,1.67945 -4.37766,1.73962 -0.91697,0.0292 -1.87563,-0.0151 -2.13035,-0.0986 z m 6.85416,-8.08659 c 0,-1.00789 -1.28989,-2.6689 -2.57679,-3.31817 -2.5178,-1.2703 -5.59385,-0.36491 -6.91282,2.03469 -0.91621,1.66687 -1.20134,1.5673 4.48793,1.5673 4.36904,0 5.00168,-0.0359 5.00168,-0.28382 z m -81.694152,1.41396 v -6.65026 l 0.83361,-0.0663 0.833622,-0.0663 v 6.71656 6.71656 h -0.833622 -0.83361 z m 3.334442,2.23794 c 0,-5.21425 0.11483,-5.80156 1.41757,-7.25053 1.12057,-1.24634 2.39471,-1.88938 3.9685,-2.00282 2.5663,-0.18498 4.65299,0.98634 5.75957,3.23302 l 0.61758,1.25388 v 4.54307 4.54307 l -0.87992,0.0565 -0.87993,0.0565 v -4.2432 c 0,-2.67971 -0.0777,-4.47523 -0.21083,-4.8729 -0.32099,-0.95873 -1.00598,-1.77118 -1.97211,-2.33911 -0.70591,-0.41496 -1.08704,-0.51068 -1.98513,-0.49859 -1.24231,0.0167 -1.98197,0.32828 -2.85709,1.20339 -1.18732,1.18733 -1.21246,1.30991 -1.27914,6.23786 l -0.0608,4.49225 h -0.81914 -0.81915 z m 23.15595,-4.66481 v -9.07713 h 0.83361 0.83361 v 3.27817 3.27817 l 0.60206,-0.58259 c 1.45017,-1.40329 3.92431,-1.82951 5.78898,-0.99725 1.15777,0.51674 2.38175,1.6884 3.02587,2.89652 l 0.49384,0.92624 v 4.63119 4.63118 h -0.83362 -0.83361 l -0.0926,-4.53856 c -0.10061,-4.92964 -0.13931,-5.12219 -1.23389,-6.13833 -0.85542,-0.79413 -1.61923,-1.08632 -2.83974,-1.08632 -1.83678,0 -3.4355,1.12352 -3.88088,2.72733 -0.10923,0.39335 -0.19477,2.5451 -0.19535,4.91413 l -10e-4,4.21438 h -0.83361 -0.83361 z m -26.382932,-6.13459 c -0.65022,-0.51147 -0.59988,-1.35709 0.1123,-1.88641 0.43859,-0.32598 0.56525,-0.34186 1.06753,-0.1338 0.950352,0.39365 1.012052,1.77855 0.0978,2.19512 -0.63455,0.28912 -0.6989,0.28031 -1.27762,-0.17491 z"/>
+                        </svg>
+                    </div>
+                </a>
+                
+                <!-- Mobile User Menu -->
+                <div class="me-3">
+                    
+                        <div class="d-flex gap-2">
+                            <a class="btn btn-outline-primary btn-sm" href="/auth/login">
+                                <i class="bi bi-person"></i> Log In
+                            </a>
+                            <a class="btn btn-primary btn-sm" href="/auth/register">
+                                <i class="bi bi-person-plus"></i> Join
+                            </a>
+                        </div>
+                    
+                </div>
+            </div>
+            
+            <!-- Mobile second row: Full-width Search -->
+            <div class="d-lg-none w-100 mt-2 px-3">
+                <div class="d-flex align-items-center gap-2">
+                    <a href="/items" class="btn btn-primary text-nowrap">
+                        <i class="bi bi-grid"></i> Browse
+                    </a>
+                    <span class="text-muted">or</span>
+                    <form method="GET" action="/items" class="d-flex flex-grow-1">
+                        <input type="text" name="search" class="form-control me-2"
+                               placeholder="Search items..."
+                               value="benchy">
+                        
+                        <button type="submit" class="btn btn-outline-secondary">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Mobile expanded menu -->
+            
+            
+            <!-- Desktop Layout -->
+            <a class="navbar-brand d-none d-lg-block" href="/index">
+                <div class="pinshape-logo" aria-label="Pinshape">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="35 115 149 42" version="1.1">
+                        <path fill="#46a3d8" d="m 47.825596,153.92574 c -0.829837,-0.13856 -2.481378,-0.63845 -3.380768,-1.0233 l -0.879926,-0.37651 v -4.70574 -4.70573 l 1.157798,0.98032 c 0.636788,0.53917 1.54208,1.20486 2.01176,1.4793 2.340756,1.36776 5.837926,1.93118 8.501038,1.36957 3.568297,-0.7525 6.754087,-3.2616 8.418362,-6.63024 2.55006,-5.16154 1.467256,-11.05443 -2.73897,-14.90615 -4.636759,-4.24596 -11.606952,-4.22436 -16.223971,0.0503 -2.00186,1.85341 -3.11645,3.63827 -3.859857,6.18102 -0.247893,0.84789 -0.315507,2.51096 -0.402935,9.91074 l -0.105057,8.89188 -1.574604,-1.58169 c -4.62087,-4.64168 -7.495996,-11.31559 -7.158546,-16.61683 0.504465,-7.92501 7.877138,-14.31997 17.06929,-14.80569 4.911219,-0.25952 11.47425,1.31759 17.104138,4.11015 3.254937,1.61453 5.483187,3.16101 7.310812,5.07396 3.375087,3.53267 3.923403,6.70795 1.880845,10.89191 -3.881464,7.95076 -17.192885,16.65844 -25.246918,16.51529 -0.780655,-0.0139 -1.627776,-0.06 -1.882491,-0.10256 z m 35.607165,-12.97847 0.05299,-6.6226 0.497977,-1.06254 c 0.636242,-1.35756 2.083607,-2.80493 3.441166,-3.44117 0.920131,-0.43123 1.298409,-0.49787 2.822392,-0.4972 1.548858,6.8e-4 1.885959,0.0626 2.811683,0.51657 1.399709,0.68639 2.955294,2.37137 3.492712,3.78325 0.29706,0.78043 0.40789,1.47425 0.40789,2.55356 0,2.16213 -0.504688,3.36654 -2.064155,4.926 -1.63784,1.63784 -2.784613,2.08958 -5.018625,1.97692 -1.775098,-0.0895 -2.801655,-0.4834 -4.054351,-1.55566 l -0.762085,-0.65232 v 3.3489 3.34889 h -0.840289 -0.840289 z m 8.22466,0.23573 c 1.829968,-0.54344 3.329392,-2.42673 3.537502,-4.44313 0.21182,-2.05233 -0.921595,-4.19353 -2.747035,-5.18959 -0.826459,-0.45095 -1.217763,-0.54509 -2.293228,-0.55169 -1.097979,-0.007 -1.447887,0.0757 -2.282908,0.53812 -1.602415,0.88731 -2.601477,2.40625 -2.764391,4.20289 -0.170246,1.8775 0.568804,3.5556 2.070297,4.70085 1.313074,1.00153 2.785711,1.24563 4.479763,0.74255 z m 61.426499,-0.0399 c 0.0577,-6.23155 0.0741,-6.48367 0.4872,-7.5125 0.55817,-1.39004 1.93866,-2.88121 3.40183,-3.67457 1.09592,-0.59422 1.27551,-0.63306 2.9274,-0.63306 1.51853,0 1.90402,0.0676 2.81116,0.49284 1.47191,0.69 2.63458,1.8283 3.34833,3.27814 0.55807,1.1336 0.60205,1.35879 0.60205,3.08318 0,1.72796 -0.0432,1.94807 -0.60772,3.09472 -0.68249,1.38633 -1.93994,2.64207 -3.33238,3.32785 -0.74065,0.36476 -1.16318,0.43159 -2.72881,0.43159 -1.64035,0 -1.96915,-0.0575 -2.87134,-0.50219 -0.56038,-0.2762 -1.28789,-0.7491 -1.6167,-1.05088 l -0.59784,-0.54869 -0.0505,3.27385 -0.0505,3.27385 -0.89092,0.0569 -0.89092,0.0569 z m 8.99362,-0.2188 c 3.33541,-1.7016 3.91904,-6.03612 1.16021,-8.61668 -0.88561,-0.82839 -2.26231,-1.41004 -3.3374,-1.41004 -1.60994,0 -3.46439,1.15254 -4.38668,2.72632 -0.73987,1.26248 -0.83071,3.34549 -0.20547,4.7112 0.67283,1.46966 1.77722,2.46187 3.29422,2.95961 0.77938,0.25573 2.63562,0.0579 3.47512,-0.37041 z m -112.124016,2.80239 c -5.855106,-2.08615 -8.196782,-9.05668 -4.784579,-14.24236 1.886977,-2.86772 4.687591,-4.29616 8.02883,-4.09505 2.762133,0.16626 5.031415,1.3935 6.712906,3.63038 3.614192,4.80793 1.930557,11.65546 -3.50211,14.24346 -1.366013,0.65074 -1.570223,0.69422 -3.488668,0.74282 -1.585967,0.0402 -2.243602,-0.0217 -2.966379,-0.27925 z m 68.232886,-0.67595 c -1.65329,-0.44517 -2.89594,-1.80802 -3.07189,-3.36904 l -0.0923,-0.81848 h 0.95033 c 0.92249,0 0.95033,0.0156 0.95033,0.53076 0,0.97158 1.22972,2.06271 2.32471,2.06271 0.74955,0 1.73623,-0.54609 2.03677,-1.12727 0.14834,-0.28686 0.26971,-0.86748 0.26971,-1.29028 0,-1.10881 -0.79125,-1.84229 -2.56715,-2.37971 -2.24721,-0.68005 -3.13573,-1.51 -3.43863,-3.21195 -0.37646,-2.11526 1.52511,-4.20248 3.83832,-4.21306 1.7605,-0.008 3.64944,1.56716 3.64944,3.04332 0,0.44328 -0.0569,0.47231 -0.92624,0.47231 -0.8096,0 -0.92623,-0.0477 -0.92623,-0.37891 0,-0.54175 -0.77565,-1.24328 -1.53141,-1.38506 -0.8895,-0.16687 -1.7549,0.30675 -2.10899,1.15422 -0.5655,1.35343 0.0908,2.17507 2.33405,2.92215 2.53042,0.8427 3.52932,2.01134 3.52932,4.12905 0,0.8787 -0.10222,1.24235 -0.54584,1.94187 -0.64258,1.01323 -1.62971,1.71303 -2.78862,1.97692 -0.98537,0.22437 -0.81083,0.22988 -1.88572,-0.0596 z m 24.10069,-0.36083 c -2.01545,-0.82913 -3.45163,-2.37954 -4.08282,-4.40756 -1.04927,-3.3713 0.44437,-6.78425 3.72706,-8.5163 0.71591,-0.37774 1.09558,-0.44007 2.68894,-0.44146 1.72382,-0.001 1.94289,0.0415 3.09082,0.6061 1.38717,0.68232 2.62347,1.91958 3.32067,3.32323 0.41972,0.84503 0.44249,1.08699 0.49834,5.29577 l 0.0585,4.41028 -0.89213,-0.057 -0.89214,-0.057 v -0.97287 c 0,-0.53509 -0.0289,-0.97273 -0.0642,-0.97255 -0.0353,1.8e-4 -0.43985,0.33099 -0.89899,0.73514 -1.70095,1.49723 -4.41566,1.93387 -6.55407,1.05415 z m 4.57504,-1.7528 c 0.99185,-0.50601 2.16389,-1.81382 2.56369,-2.86068 0.41101,-1.07622 0.33251,-3.24832 -0.15354,-4.24813 -1.48981,-3.0646 -5.32283,-3.82031 -7.85043,-1.54778 -1.31845,1.1854 -1.78132,2.34306 -1.67452,4.18802 0.0966,1.66796 0.6074,2.70868 1.85284,3.77473 1.4316,1.2254 3.64732,1.51756 5.26196,0.69384 z m 26.37603,2.02393 c -1.7555,-0.57519 -3.49717,-2.06468 -4.38424,-3.74942 -0.48426,-0.91973 -0.52475,-1.15424 -0.52398,-3.03449 7.2e-4,-1.78637 0.0568,-2.15197 0.45493,-2.96396 0.58704,-1.19741 2.35059,-2.96673 3.43531,-3.44655 4.30519,-1.90439 9.39034,1.09094 9.6865,5.7057 l 0.0868,1.35318 h -5.97652 -5.97652 l 0.11056,0.68129 c 0.16344,1.00716 1.02403,2.26081 2.02362,2.94787 2.34074,1.60888 5.45669,1.10504 7.03771,-1.13798 0.55002,-0.78031 0.62795,-0.82395 1.47136,-0.82395 0.48981,0 0.88979,0.0625 0.88884,0.13893 -0.005,0.38328 -1.16465,2.09052 -1.8264,2.68837 -1.36377,1.23209 -2.48954,1.67945 -4.37766,1.73962 -0.91697,0.0292 -1.87563,-0.0151 -2.13035,-0.0986 z m 6.85416,-8.08659 c 0,-1.00789 -1.28989,-2.6689 -2.57679,-3.31817 -2.5178,-1.2703 -5.59385,-0.36491 -6.91282,2.03469 -0.91621,1.66687 -1.20134,1.5673 4.48793,1.5673 4.36904,0 5.00168,-0.0359 5.00168,-0.28382 z m -81.694152,1.41396 v -6.65026 l 0.83361,-0.0663 0.833622,-0.0663 v 6.71656 6.71656 h -0.833622 -0.83361 z m 3.334442,2.23794 c 0,-5.21425 0.11483,-5.80156 1.41757,-7.25053 1.12057,-1.24634 2.39471,-1.88938 3.9685,-2.00282 2.5663,-0.18498 4.65299,0.98634 5.75957,3.23302 l 0.61758,1.25388 v 4.54307 4.54307 l -0.87992,0.0565 -0.87993,0.0565 v -4.2432 c 0,-2.67971 -0.0777,-4.47523 -0.21083,-4.8729 -0.32099,-0.95873 -1.00598,-1.77118 -1.97211,-2.33911 -0.70591,-0.41496 -1.08704,-0.51068 -1.98513,-0.49859 -1.24231,0.0167 -1.98197,0.32828 -2.85709,1.20339 -1.18732,1.18733 -1.21246,1.30991 -1.27914,6.23786 l -0.0608,4.49225 h -0.81914 -0.81915 z m 23.15595,-4.66481 v -9.07713 h 0.83361 0.83361 v 3.27817 3.27817 l 0.60206,-0.58259 c 1.45017,-1.40329 3.92431,-1.82951 5.78898,-0.99725 1.15777,0.51674 2.38175,1.6884 3.02587,2.89652 l 0.49384,0.92624 v 4.63119 4.63118 h -0.83362 -0.83361 l -0.0926,-4.53856 c -0.10061,-4.92964 -0.13931,-5.12219 -1.23389,-6.13833 -0.85542,-0.79413 -1.61923,-1.08632 -2.83974,-1.08632 -1.83678,0 -3.4355,1.12352 -3.88088,2.72733 -0.10923,0.39335 -0.19477,2.5451 -0.19535,4.91413 l -10e-4,4.21438 h -0.83361 -0.83361 z m -26.382932,-6.13459 c -0.65022,-0.51147 -0.59988,-1.35709 0.1123,-1.88641 0.43859,-0.32598 0.56525,-0.34186 1.06753,-0.1338 0.950352,0.39365 1.012052,1.77855 0.0978,2.19512 -0.63455,0.28912 -0.6989,0.28031 -1.27762,-0.17491 z"/>
+                    </svg>
+                </div>
+            </a>
+            
+            <!-- Desktop navigation -->
+            <div class="d-none d-lg-flex w-100 align-items-center">
+                <ul class="navbar-nav">
+                    <!-- Desktop navigation items -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="/items">
+                            <i class="bi bi-grid"></i> Browse Items
+                        </a>
+                    </li>
+                </ul>
+                
+                <!-- Search form that fills the middle space -->
+                <form method="GET" action="/items" class="d-flex align-items-center flex-grow-1 mx-3">
+                    <input type="text" name="search" class="form-control me-2" 
+                           placeholder="Search items..." 
+                           value="benchy">
+                    
+                    <button type="submit" class="btn btn-outline-secondary">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </form>
+                
+                <!-- Flash Messages in Navigation -->
+                
+                    
+                
+                
+                <ul class="navbar-nav">
+                    
+                        <!-- Desktop Anonymous User Menu -->
+                        <li class="nav-item d-none d-lg-block">
+                            <a class="nav-link" href="/auth/login">
+                                <i class="bi bi-person"></i> Log In
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="btn btn-primary text-white ms-2" href="/auth/register">
+                                <i class="bi bi-person-plus me-1"></i> Join Free
+                            </a>
+                        </li>
+                    
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Breadcrumbs -->
+    
+<div class="container">
+    <nav aria-label="breadcrumb" class="py-2">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="/index">Home</a></li>
+            
+                <li class="breadcrumb-item active" aria-current="page">Items</li>
+            
+        </ol>
+    </nav>
+</div>
+
+    
+    <!-- Main Content -->
+    <main>
+        
+<div class="container pb-4">
+    <!-- Page Header -->
+    
+<div class="row mb-4">
+    <div class="col-12">
+        <div class="d-flex align-items-start justify-content-between flex-wrap gap-3 mb-2">
+            
+                <!-- Combined Search Type and Category Selector -->
+                <div class="d-flex align-items-center gap-3">
+                    <!-- Search Type Form -->
+                    <form method="GET" class="d-inline-block" id="searchTypeForm">
+                        <!-- Preserve other form parameters -->
+                        
+                            <input type="hidden" name="search" value="benchy">
+                        
+                        
+                        
+                        
+                        
+                        
+
+                        <h1 class="h2 fw-bold mb-0 d-inline browse-sentence">
+                            Browse
+                            <div class="dropdown d-inline">
+                                <button class="btn sentence-dropdown-btn" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Items
+                                    <i class="bi bi-chevron-down ms-1"></i>
+                                </button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item search-type-option" href="#" data-value="items">Items</a></li>
+                                    <li><a class="dropdown-item search-type-option" href="#" data-value="collections">Collections</a></li>
+                                    
+                                </ul>
+                                <input type="hidden" name="search_type" id="searchTypeHidden" value="items">
+                            </div>
+                        </h1>
+                    </form>
+
+                    <!-- Category Dropdown (only for Items search) - directly adjacent to Browse Items -->
+                    
+                    <form method="GET" class="d-inline-block category-form" id="categoryForm">
+                        <!-- Preserve other form parameters -->
+                        
+                            <input type="hidden" name="search" value="benchy">
+                        
+                        
+                            <input type="hidden" name="search_type" value="items">
+                        
+                        
+                        
+                        
+                        
+
+                        <div class="dropdown">
+                            <button class="btn btn-outline-secondary dropdown-toggle category-dropdown-btn" type="button" id="categoryDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                                
+                                    All
+                                
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item category-option" href="#" data-value="">All</a></li>
+                                
+                                    <li><a class="dropdown-item category-option" href="#" data-value="1">Art</a></li>
+                                
+                                    <li><a class="dropdown-item category-option" href="#" data-value="4">Gadgets</a></li>
+                                
+                                    <li><a class="dropdown-item category-option" href="#" data-value="6">Home Living</a></li>
+                                
+                                    <li><a class="dropdown-item category-option" href="#" data-value="3">Jewelry + Fashion</a></li>
+                                
+                                    <li><a class="dropdown-item category-option" href="#" data-value="7">Miniatures</a></li>
+                                
+                                    <li><a class="dropdown-item category-option" href="#" data-value="14">Other</a></li>
+                                
+                                    <li><a class="dropdown-item category-option" href="#" data-value="11">People + Creatures</a></li>
+                                
+                                    <li><a class="dropdown-item category-option" href="#" data-value="8">Toys + Games</a></li>
+                                
+                            </ul>
+                            <input type="hidden" name="category" id="categoryHidden" value="">
+                        </div>
+                    </form>
+                    
+                </div>
+            
+
+            <!-- Filters and Sort Controls (positioned on right for desktop, wrap below on mobile) -->
+            
+            
+
+
+<div class="d-flex align-items-center gap-2 order-md-last">
+    <form method="GET" class="d-flex align-items-center gap-2" id="mainSearchForm">
+        <!-- Preserve all form parameters -->
+        
+        
+            <input type="hidden" name="search" value="benchy">
+        
+        <input type="hidden" name="search_type" value="items">
+
+        <!-- Filters Dropdown (only for items search) -->
+        
+        <div class="dropdown">
+            
+            
+            
+            <button class="btn btn-outline-primary dropdown-toggle" type="button" id="filtersDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="bi bi-funnel"></i> Filters
+                
+            </button>
+            <div class="dropdown-menu dropdown-menu-end p-3 filters-dropdown-menu" aria-labelledby="filtersDropdown">
+                <h6 class="dropdown-header px-0 mb-2">Show</h6>
+
+                <div class="form-check mb-3">
+                    <input class="form-check-input" type="checkbox" id="showNsfw" name="show_nsfw" value="1" >
+                    <label class="form-check-label" for="showNsfw">
+                        Include NSFW
+                    </label>
+                </div>
+
+                <!-- License Section - Below the two columns -->
+                <div class="mb-3">
+                    <h6 class="dropdown-header px-0 mb-2">License:</h6>
+                    <div class="dropdown">
+                        <button class="btn btn-outline-secondary dropdown-toggle w-100 text-start d-flex align-items-center justify-content-between license-filter-btn"
+                                type="button"
+                                id="licenseDropdown"
+                                data-bs-toggle="dropdown"
+                                aria-expanded="false"
+                                data-selected-value="">
+                            <span class="license-display">
+                                
+                                    <span class="text-muted">Any</span>
+                                
+                            </span>
+                        </button>
+                        <ul class="dropdown-menu" aria-labelledby="licenseDropdown">
+                            <li><a class="dropdown-item license-option" href="#" data-value="">
+                                <span class="text-muted">Any</span>
+                            </a></li>
+                            
+                            <li><a class="dropdown-item license-option"
+                                   href="#"
+                                   data-value="1">
+                                <span class="fw-medium">
+                                    
+                                        Attribution
+                                    
+                                </span>
+                            </a></li>
+                            
+                            <li><a class="dropdown-item license-option"
+                                   href="#"
+                                   data-value="2">
+                                <span class="fw-medium">
+                                    
+                                        Attribution, ShareAlike
+                                    
+                                </span>
+                            </a></li>
+                            
+                            <li><a class="dropdown-item license-option"
+                                   href="#"
+                                   data-value="3">
+                                <span class="fw-medium">
+                                    
+                                        Attribution, Non-Commercial
+                                    
+                                </span>
+                            </a></li>
+                            
+                            <li><a class="dropdown-item license-option"
+                                   href="#"
+                                   data-value="4">
+                                <span class="fw-medium">
+                                    
+                                        Attribution, Non-Commercial, ShareAlike
+                                    
+                                </span>
+                            </a></li>
+                            
+                            <li><a class="dropdown-item license-option"
+                                   href="#"
+                                   data-value="5">
+                                <span class="fw-medium">
+                                    
+                                        Attribution, No Derivatives
+                                    
+                                </span>
+                            </a></li>
+                            
+                            <li><a class="dropdown-item license-option"
+                                   href="#"
+                                   data-value="6">
+                                <span class="fw-medium">
+                                    
+                                        Attribution, Non-Commercial, No Derivatives
+                                    
+                                </span>
+                            </a></li>
+                            
+                            <li><a class="dropdown-item license-option"
+                                   href="#"
+                                   data-value="7">
+                                <span class="fw-medium">
+                                    
+                                        Public Domain
+                                    
+                                </span>
+                            </a></li>
+                            
+                        </ul>
+                    </div>
+                    <!-- Hidden input to store the license value -->
+                    <input type="hidden" name="license" id="licenseInput" value="">
+                </div>
+
+                <div class="d-grid">
+                    <button type="submit" class="btn btn-primary btn-sm">Apply Filters</button>
+                </div>
+            </div>
+        </div>
+        
+
+        <!-- Sort -->
+        <div class="dropdown">
+            <button class="btn btn-outline-secondary dropdown-toggle sort-dropdown-btn" type="button" id="sortDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="bi bi-sort-down"></i>
+                Most Popular
+            </button>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item sort-option" href="#" data-value="popular">Most Popular</a></li>
+                <li><a class="dropdown-item sort-option" href="#" data-value="newest">Newest First</a></li>
+                <li><a class="dropdown-item sort-option" href="#" data-value="oldest">Oldest First</a></li>
+            </ul>
+            <input type="hidden" name="sort" id="sortHidden" value="popular">
+        </div>
+    </form>
+</div>
+            
+        </div>
+        
+            <p class="text-muted">Discover amazing 3D designs from our community</p>
+        
+    </div>
+</div>
+    
+    
+    <!-- Hidden data attributes for moderation system -->
+    <div class="d-none" 
+         data-pagination-current="1"
+         data-pagination-total="1"
+         data-pagination-per-page="12"
+         data-pagination-has-next="false"
+         data-pagination-has-prev="false"
+         data-user-is-admin="false"
+         data-user-is-moderator="false"
+         id="moderationDataContainer">
+    </div>
+    
+    <!-- Results Info -->
+    
+    <div class="row mb-3">
+        <div class="col-12">
+            <p class="text-muted">
+                Showing 1 - 
+                11 
+                of 11 items
+                for "benchy"
+            </p>
+        </div>
+    </div>
+    
+    
+    <!-- Results Display (Conditional based on search type) -->
+    
+
+    <!-- Items Grid -->
+    
+    <div class="row" id="items-grid">
+        
+<style>
+  .item-card-featured .item-description {
+    overflow: hidden;
+    display: -webkit-box;
+    line-clamp: 2;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+  .item-card-featured .item-price {
+    font-size: 18px;
+    font-weight: 700;
+    color: #28a745;
+    margin-bottom: 10px;
+  }
+</style>
+
+
+  
+  
+  
+
+
+
+<div class="col-xl-3 col-lg-4 col-md-6 mb-4">
+    
+    <div class="card card-item h-100">
+    <!-- Item Image - Clickable -->
+    <a href="/items/4786-3dbenchy-the-jolly-3d-printing-torture-test" class="text-decoration-none">
+        <div class="position-relative">
+            
+            
+                <img srcset="//assets.pinshape.com/uploads/image/file/18131/small_3dbenchy-the-jolly-3d-printing-torture-test-3d-printing-18131.JPG 300w,
+                             //assets.pinshape.com/uploads/image/file/18131/container_3dbenchy-the-jolly-3d-printing-torture-test-3d-printing-18131.JPG 600w"
+                     sizes="(max-width: 1200px) 300px,
+                            (max-width: 992px) 350px,
+                            450px"
+                     src="//assets.pinshape.com/uploads/image/file/18131/container_3dbenchy-the-jolly-3d-printing-torture-test-3d-printing-18131.JPG" 
+                     class="card-img-top item-image" 
+                     alt="#3DBenchy - The jolly 3D printing torture-test"
+                     onerror="handleImageError(this)">
+            
+            
+            <!-- Price Badge -->
+            <div class="position-absolute top-0 end-0 m-2">
+                <span class="price-badge">Free</span>
+            </div>
+            
+            <!-- NSFW Badge -->
+            
+            
+            <!-- NSFW Blur Overlay -->
+            <!-- Debug: item.nsfw_flag=False, current_user.is_authenticated=False, current_user.nsfw_flag=N/A -->
+            
+            
+            <!-- Action Buttons -->
+            
+        </div>
+    </a>
+    
+    <!-- Item Info -->
+    <div class="card-body d-flex flex-column">
+        <!-- Title and Description - Clickable -->
+        <a href="/items/4786-3dbenchy-the-jolly-3d-printing-torture-test" class="text-decoration-none">
+            <h5 class="card-title text-dark">
+                #3DBenchy - The jolly 3D printing torture-test
+            </h5>
+            
+            <p class="card-text text-muted flex-grow-1">
+                #3DBenchy is a 3D model specifically designed for testing and benchmarking 3D...
+            </p>
+        </a>
+        
+        <!-- Stats and Creator - NOT Clickable -->
+        <div class="mt-auto">
+            <div class="d-flex justify-content-between align-items-center">
+                <div class="stats-text">
+                    <span><i class="bi bi-heart"></i> <span class="likes-count">911</span></span>
+                    <span><i class="bi bi-download"></i> 21984</span>
+                </div>
+                <small class="text-muted">
+                    
+<a href="/users/839-creativetools" class="text-decoration-none text-muted d-flex align-items-center designer-link">
+    <img src="//assets.pinshape.com/uploads/user/avatar/839/Creative_Tools_-_Logotype_-_Color__800_x_800_pixels_.png" 
+         class="rounded-circle me-2 designer-avatar" 
+         width="24" height="24" 
+         alt="CreativeTools"
+         title="CreativeTools"
+         onerror="handleAvatarError(this)">
+    <span class="designer-name">by CreativeTools</span>
+</a>
+ 
+                </small>
+            </div>
+            
+            <!-- Moderation Controls (admin users only) -->
+            
+        </div>
+    </div>
+</div> 
+</div>
+
+
+<div class="col-xl-3 col-lg-4 col-md-6 mb-4">
+    
+    <div class="card card-item h-100">
+    <!-- Item Image - Clickable -->
+    <a href="/items/12513-smartphone-photo-studio-for-3dbenchy-and-tiny-stuff" class="text-decoration-none">
+        <div class="position-relative">
+            
+            
+                <img srcset="//assets.pinshape.com/uploads/image/file/44368/small_smartphone-photo-studio-for-3dbenchy-and-tiny-stuff-3d-printing-44368.JPG 300w,
+                             //assets.pinshape.com/uploads/image/file/44368/container_smartphone-photo-studio-for-3dbenchy-and-tiny-stuff-3d-printing-44368.JPG 600w"
+                     sizes="(max-width: 1200px) 300px,
+                            (max-width: 992px) 350px,
+                            450px"
+                     src="//assets.pinshape.com/uploads/image/file/44368/container_smartphone-photo-studio-for-3dbenchy-and-tiny-stuff-3d-printing-44368.JPG" 
+                     class="card-img-top item-image" 
+                     alt="Smartphone Photo Studio for #3DBenchy and tiny stuff"
+                     onerror="handleImageError(this)">
+            
+            
+            <!-- Price Badge -->
+            <div class="position-absolute top-0 end-0 m-2">
+                <span class="price-badge">Free</span>
+            </div>
+            
+            <!-- NSFW Badge -->
+            
+            
+            <!-- NSFW Blur Overlay -->
+            <!-- Debug: item.nsfw_flag=False, current_user.is_authenticated=False, current_user.nsfw_flag=N/A -->
+            
+            
+            <!-- Action Buttons -->
+            
+        </div>
+    </a>
+    
+    <!-- Item Info -->
+    <div class="card-body d-flex flex-column">
+        <!-- Title and Description - Clickable -->
+        <a href="/items/12513-smartphone-photo-studio-for-3dbenchy-and-tiny-stuff" class="text-decoration-none">
+            <h5 class="card-title text-dark">
+                Smartphone Photo Studio for #3DBenchy and tiny stuff
+            </h5>
+            
+            <p class="card-text text-muted flex-grow-1">
+                DESCRIPTIONThis 3D-printable camera rig for smartphones is designed to create...
+            </p>
+        </a>
+        
+        <!-- Stats and Creator - NOT Clickable -->
+        <div class="mt-auto">
+            <div class="d-flex justify-content-between align-items-center">
+                <div class="stats-text">
+                    <span><i class="bi bi-heart"></i> <span class="likes-count">335</span></span>
+                    <span><i class="bi bi-download"></i> 2013</span>
+                </div>
+                <small class="text-muted">
+                    
+<a href="/users/839-creativetools" class="text-decoration-none text-muted d-flex align-items-center designer-link">
+    <img src="//assets.pinshape.com/uploads/user/avatar/839/Creative_Tools_-_Logotype_-_Color__800_x_800_pixels_.png" 
+         class="rounded-circle me-2 designer-avatar" 
+         width="24" height="24" 
+         alt="CreativeTools"
+         title="CreativeTools"
+         onerror="handleAvatarError(this)">
+    <span class="designer-name">by CreativeTools</span>
+</a>
+ 
+                </small>
+            </div>
+            
+            <!-- Moderation Controls (admin users only) -->
+            
+        </div>
+    </div>
+</div> 
+</div>
+
+
+<div class="col-xl-3 col-lg-4 col-md-6 mb-4">
+    
+    <div class="card card-item h-100">
+    <!-- Item Image - Clickable -->
+    <a href="/items/36694-rc-boat-3dbenchy" class="text-decoration-none">
+        <div class="position-relative">
+            
+            
+                <img srcset="//assets.pinshape.com/uploads/image/file/151672/small_rc-boat-3dbenchy-3d-printing-151672.jpg 300w,
+                             //assets.pinshape.com/uploads/image/file/151672/container_rc-boat-3dbenchy-3d-printing-151672.jpg 600w"
+                     sizes="(max-width: 1200px) 300px,
+                            (max-width: 992px) 350px,
+                            450px"
+                     src="//assets.pinshape.com/uploads/image/file/151672/container_rc-boat-3dbenchy-3d-printing-151672.jpg" 
+                     class="card-img-top item-image" 
+                     alt="RC Boat 3DBenchy"
+                     onerror="handleImageError(this)">
+            
+            
+            <!-- Price Badge -->
+            <div class="position-absolute top-0 end-0 m-2">
+                <span class="price-badge">Free</span>
+            </div>
+            
+            <!-- NSFW Badge -->
+            
+            
+            <!-- NSFW Blur Overlay -->
+            <!-- Debug: item.nsfw_flag=False, current_user.is_authenticated=False, current_user.nsfw_flag=N/A -->
+            
+            
+            <!-- Action Buttons -->
+            
+        </div>
+    </a>
+    
+    <!-- Item Info -->
+    <div class="card-body d-flex flex-column">
+        <!-- Title and Description - Clickable -->
+        <a href="/items/36694-rc-boat-3dbenchy" class="text-decoration-none">
+            <h5 class="card-title text-dark">
+                RC Boat 3DBenchy
+            </h5>
+            
+            <p class="card-text text-muted flex-grow-1">
+                So i decided to make an RC-Benchy boat. Its printed with 25% infill ABS I pri...
+            </p>
+        </a>
+        
+        <!-- Stats and Creator - NOT Clickable -->
+        <div class="mt-auto">
+            <div class="d-flex justify-content-between align-items-center">
+                <div class="stats-text">
+                    <span><i class="bi bi-heart"></i> <span class="likes-count">15</span></span>
+                    <span><i class="bi bi-download"></i> 149</span>
+                </div>
+                <small class="text-muted">
+                    
+<a href="/users/219475-kims3diy" class="text-decoration-none text-muted d-flex align-items-center designer-link">
+    <img src="//assets.pinshape.com/uploads/user/avatar/219475/logga.jpg" 
+         class="rounded-circle me-2 designer-avatar" 
+         width="24" height="24" 
+         alt="Kims3diy"
+         title="Kims3diy"
+         onerror="handleAvatarError(this)">
+    <span class="designer-name">by Kims3diy</span>
+</a>
+ 
+                </small>
+            </div>
+            
+            <!-- Moderation Controls (admin users only) -->
+            
+        </div>
+    </div>
+</div> 
+</div>
+
+  <div class="col-xl-3 col-lg-4 col-md-6 mb-4">
+      
+          
+          <div class="card card-item h-100 item-card-featured" data-featured="true" data-placement-index="3" aria-label="Product">
+              <!-- Image - Clickable -->
+              <a href="#" target="_blank" rel="noopener" class="item-link text-decoration-none" aria-label="Featured product">
+                  <div class="position-relative">
+                      <img src="/static/images/placeholder-item.svg?v=a048b4e3db" class="card-img-top item-image" alt="Featured product">
+                  </div>
+              </a>
+
+              <!-- Body -->
+              <div class="card-body d-flex flex-column">
+                  <a href="#" target="_blank" rel="noopener" class="item-link text-decoration-none">
+                      <h5 class="card-title text-dark item-title">Featured Product</h5>
+                      <p class="card-text text-muted flex-grow-1 item-description">&nbsp;</p>
+                  </a>
+
+                  <div class="item-price">&nbsp;</div>
+                  <a href="#" target="_blank" rel="noopener" class="item-link btn btn-primary w-100 mt-2">View Details</a>
+              </div>
+          </div>
+      
+  </div>
+
+
+<div class="col-xl-3 col-lg-4 col-md-6 mb-4">
+    
+    <div class="card card-item h-100">
+    <!-- Item Image - Clickable -->
+    <a href="/items/28425-wave-stand-for-the-3dbenchy" class="text-decoration-none">
+        <div class="position-relative">
+            
+            
+                <img srcset="//assets.pinshape.com/uploads/image/file/111050/small_wave-stand-for-the-3dbenchy-3d-printing-111050.jpg 300w,
+                             //assets.pinshape.com/uploads/image/file/111050/container_wave-stand-for-the-3dbenchy-3d-printing-111050.jpg 600w"
+                     sizes="(max-width: 1200px) 300px,
+                            (max-width: 992px) 350px,
+                            450px"
+                     src="//assets.pinshape.com/uploads/image/file/111050/container_wave-stand-for-the-3dbenchy-3d-printing-111050.jpg" 
+                     class="card-img-top item-image" 
+                     alt="Wave stand for the #3DBenchy "
+                     onerror="handleImageError(this)">
+            
+            
+            <!-- Price Badge -->
+            <div class="position-absolute top-0 end-0 m-2">
+                <span class="price-badge">Free</span>
+            </div>
+            
+            <!-- NSFW Badge -->
+            
+            
+            <!-- NSFW Blur Overlay -->
+            <!-- Debug: item.nsfw_flag=False, current_user.is_authenticated=False, current_user.nsfw_flag=N/A -->
+            
+            
+            <!-- Action Buttons -->
+            
+        </div>
+    </a>
+    
+    <!-- Item Info -->
+    <div class="card-body d-flex flex-column">
+        <!-- Title and Description - Clickable -->
+        <a href="/items/28425-wave-stand-for-the-3dbenchy" class="text-decoration-none">
+            <h5 class="card-title text-dark">
+                Wave stand for the #3DBenchy 
+            </h5>
+            
+            <p class="card-text text-muted flex-grow-1">
+                I decided to print the #3DBenchy - The jolly 3D printing torture-test
+
+on my...
+            </p>
+        </a>
+        
+        <!-- Stats and Creator - NOT Clickable -->
+        <div class="mt-auto">
+            <div class="d-flex justify-content-between align-items-center">
+                <div class="stats-text">
+                    <span><i class="bi bi-heart"></i> <span class="likes-count">15</span></span>
+                    <span><i class="bi bi-download"></i> 230</span>
+                </div>
+                <small class="text-muted">
+                    
+<a href="/users/20598-furnibird" class="text-decoration-none text-muted d-flex align-items-center designer-link">
+    <img src="//assets.pinshape.com/uploads/user/avatar/20598/Text_Logo.jpg" 
+         class="rounded-circle me-2 designer-avatar" 
+         width="24" height="24" 
+         alt="Furnibird"
+         title="Furnibird"
+         onerror="handleAvatarError(this)">
+    <span class="designer-name">by Furnibird</span>
+</a>
+ 
+                </small>
+            </div>
+            
+            <!-- Moderation Controls (admin users only) -->
+            
+        </div>
+    </div>
+</div> 
+</div>
+
+
+</body></html>

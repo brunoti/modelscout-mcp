@@ -1,0 +1,702 @@
+{
+  "result": {
+    "list": [
+      {
+        "id": "68e3aa0eaaaa058eab71b5b1",
+        "shareId": "71218663",
+        "createTime": 1759750670,
+        "userId": 3494656621,
+        "categoryId": "1645",
+        "categoryName": "Test Models",
+        "groupName": "Ghost Benchy",
+        "modelColor": 1,
+        "totalFileSize": 7360184,
+        "modelCount": 1,
+        "uploadSource": 1,
+        "status": 2,
+        "shareCount": 9,
+        "likeCount": 752,
+        "collectionCount": 956,
+        "commentCount": 174,
+        "covers": [
+          {
+            "url": "https://pic2-cdn.creality.com/comp/model/83b2bb4cbc5631134beaae4a96f6368b.webp",
+            "type": 2,
+            "width": 1920,
+            "height": 1920,
+            "originUrl": "https://pic2-cdn.creality.com/crealityCloud/upload/fbf86b65ab871fd08c1f29f45ecf1364.jpeg",
+            "surl": null
+          }
+        ],
+        "appCovers": null,
+        "pcCovers": null,
+        "editCovers": [
+          {
+            "url": "https://pic2-cdn.creality.com/comp/model/83b2bb4cbc5631134beaae4a96f6368b.webp",
+            "type": 2,
+            "width": 1920,
+            "height": 1920,
+            "originUrl": "https://pic2-cdn.creality.com/crealityCloud/upload/fbf86b65ab871fd08c1f29f45ecf1364.jpeg",
+            "surl": null
+          }
+        ],
+        "widgetId": "",
+        "widgetName": "",
+        "userInfo": {
+          "userId": 3494656621,
+          "nickName": "fifindr",
+          "avatar": "https://pic2-cdn.creality.com/avatar/0ed8b84c-24ec-4466-99d1-cbea1db5c86a",
+          "introduction": "",
+          "level": 6,
+          "memberLevel": 2,
+          "modelerLevel": 1,
+          "identity": 2,
+          "status": 1,
+          "account": "",
+          "relationship": 0,
+          "blackRelationship": 0
+        },
+        "pricingMethod": 0,
+        "payMethod": 0,
+        "totalPrice": 0,
+        "numOfPayment": 0,
+        "type": 1,
+        "license": "CXY-SL",
+        "remark": {
+          "id": "",
+          "name": "",
+          "canSlice": false
+        },
+        "downloadCount": 5066,
+        "pv": 16318,
+        "printCountTotal": 928,
+        "modelSource": 1,
+        "copyright": 0,
+        "promoCount": 0,
+        "promoPrice": 0,
+        "diffPrice": 0,
+        "rankListItem": null,
+        "blogCount": 5,
+        "realPhotoCount": 0,
+        "printType": [
+          1
+        ],
+        "workRegist": null,
+        "showTag": 0,
+        "maturityRating": "",
+        "model3mfCount": 5,
+        "authModel3mfCount": 1,
+        "total3mfSize": 7813639,
+        "activityPrizeInfo": null,
+        "urlAlias": "ghost-benchy",
+        "displayVersions": [
+          "cxy-gen2"
+        ],
+        "realStatus": 0,
+        "markItem": {
+          "taskId": "69266fd13a4a72457dfbdb7b",
+          "markUid": 3507928727,
+          "markTime": 1764134800,
+          "qualityLevel": 2,
+          "judgments": [
+            1
+          ],
+          "printAttrs": [
+            2
+          ],
+          "reason": ""
+        },
+        "lastSharedTime": 1759750670,
+        "promoInfo": null,
+        "printUVInfo": null,
+        "printVerified": null,
+        "verifyItem": null,
+        "modelStemItem": null,
+        "isShared": true,
+        "isPay": false,
+        "hasChanged": false,
+        "isLike": false,
+        "isCollection": false,
+        "isPickPrint": false,
+        "isImport": false,
+        "isOriginal": false,
+        "isVip": false,
+        "isCommercial": false,
+        "isCoupons": false,
+        "isInActivity": false,
+        "isExclusive": false,
+        "isModelBasedPrice": false,
+        "isPickModel": true,
+        "isPinned": false
+      },
+      {
+        "id": "6884d682a85d7a6a0c1110ab",
+        "shareId": "81389996",
+        "createTime": 1753536130,
+        "userId": 8729412068,
+        "categoryId": "1645",
+        "categoryName": "Test Models",
+        "groupName": "BENCHY",
+        "modelColor": 4,
+        "totalFileSize": 6957684,
+        "modelCount": 1,
+        "uploadSource": 1,
+        "status": 2,
+        "shareCount": 8,
+        "likeCount": 246,
+        "collectionCount": 268,
+        "commentCount": 16,
+        "covers": [
+          {
+            "url": "https://pic2-cdn.creality.com/comp/model/9da9609ec0351e431b8a1a035774ce4a.webp",
+            "type": 2,
+            "width": 1280,
+            "height": 1280,
+            "originUrl": "https://pic2-cdn.creality.com/crealityCloud/upload/d9c1a0936e659161de32c0235e0e8cbd.jpeg",
+            "surl": null
+          }
+        ],
+        "appCovers": [
+          {
+            "url": "https://pic2-cdn.creality.com/crealityCloud/upload/50641aed3d6e212c44108c19db898b64.webp",
+            "type": 0,
+            "width": 1349,
+            "height": 1799,
+            "originUrl": null,
+            "surl": null
+          }
+        ],
+        "pcCovers": [
+          {
+            "url": "https://pic2-cdn.creality.com/crealityCloud/upload/46cec200bdb6b5f3ff5d59a3ffb33f50.webp",
+            "type": 0,
+            "width": 1525,
+            "height": 1144,
+            "originUrl": null,
+            "surl": null
+          }
+        ],
+        "editCovers": [
+          {
+            "url": "https://pic2-cdn.creality.com/comp/model/9da9609ec0351e431b8a1a035774ce4a.webp",
+            "type": 2,
+            "width": 1280,
+            "height": 1280,
+            "originUrl": "https://pic2-cdn.creality.com/crealityCloud/upload/d9c1a0936e659161de32c0235e0e8cbd.jpeg",
+            "surl": null
+          }
+        ],
+        "widgetId": "",
+        "widgetName": "",
+        "userInfo": {
+          "userId": 8729412068,
+          "nickName": "HomeDecor",
+          "avatar": "https://pic2-cdn.creality.com/avatar/11a0d8ca-429e-4574-b534-2acb3527b20b",
+          "introduction": "I specialize in home decoration, line art, and Funko Pop characters, offering one of the largest collections for 3D printing enthusiasts. My journey for 3d began in March 2019, and since then, it has been a continuous path of learning, growth, and creativity. What once seemed impossible is now an exciting reality, thanks to the skills and knowledge I\u2019ve developed over the years.",
+          "level": 9,
+          "memberLevel": 2,
+          "modelerLevel": 1,
+          "identity": 2,
+          "status": 1,
+          "account": "",
+          "relationship": 0,
+          "blackRelationship": 0
+        },
+        "pricingMethod": 0,
+        "payMethod": 0,
+        "totalPrice": 0,
+        "numOfPayment": 0,
+        "type": 1,
+        "license": "CC BY",
+        "remark": {
+          "id": "",
+          "name": "",
+          "canSlice": false
+        },
+        "downloadCount": 1156,
+        "pv": 5314,
+        "printCountTotal": 714,
+        "modelSource": 1,
+        "copyright": 0,
+        "promoCount": 0,
+        "promoPrice": 0,
+        "diffPrice": 0,
+        "rankListItem": null,
+        "blogCount": 2,
+        "realPhotoCount": 0,
+        "printType": [
+          1
+        ],
+        "workRegist": null,
+        "showTag": 0,
+        "maturityRating": "general",
+        "model3mfCount": 5,
+        "authModel3mfCount": 2,
+        "total3mfSize": 2157514,
+        "activityPrizeInfo": null,
+        "urlAlias": "3d-benchy",
+        "displayVersions": [
+          "cxy-gen2"
+        ],
+        "realStatus": 0,
+        "markItem": {
+          "taskId": "690c2168670496c00694902f",
+          "markUid": 7490264997,
+          "markTime": 1762686194,
+          "qualityLevel": 3,
+          "judgments": [
+            1
+          ],
+          "printAttrs": [
+            1
+          ],
+          "reason": ""
+        },
+        "lastSharedTime": 1795485894,
+        "promoInfo": null,
+        "printUVInfo": null,
+        "printVerified": {
+          "official": true,
+          "maker": null,
+          "count": 1,
+          "fistAddTime": "2026-01-04T01:23:45.507+00:00"
+        },
+        "verifyItem": null,
+        "modelStemItem": null,
+        "isShared": true,
+        "isPay": false,
+        "hasChanged": false,
+        "isLike": false,
+        "isCollection": false,
+        "isPickPrint": false,
+        "isImport": false,
+        "isOriginal": false,
+        "isVip": false,
+        "isCommercial": false,
+        "isCoupons": false,
+        "isInActivity": false,
+        "isExclusive": false,
+        "isModelBasedPrice": false,
+        "isPickModel": false,
+        "isPinned": false
+      },
+      {
+        "id": "68189091bf737a7e52edcfbf",
+        "shareId": "60471369",
+        "createTime": 1746440337,
+        "userId": 8110653781,
+        "categoryId": "6007",
+        "categoryName": "Other",
+        "groupName": "Benchy Glass Shower Towel Hook",
+        "modelColor": 3,
+        "totalFileSize": 0,
+        "modelCount": 0,
+        "uploadSource": 1,
+        "status": 2,
+        "shareCount": 3,
+        "likeCount": 203,
+        "collectionCount": 269,
+        "commentCount": 8,
+        "covers": [
+          {
+            "url": "https://pic2-cdn.creality.com/comp/model/28770dba41cbba25df6145460445b4ac.webp",
+            "type": 2,
+            "width": 1921,
+            "height": 1921,
+            "originUrl": "https://pic2-cdn.creality.com/crealityCloud/upload/ae8e5a25496e62078c8e89c219c570dd.jpeg",
+            "surl": null
+          }
+        ],
+        "appCovers": null,
+        "pcCovers": null,
+        "editCovers": [
+          {
+            "url": "https://pic2-cdn.creality.com/comp/model/28770dba41cbba25df6145460445b4ac.webp",
+            "type": 2,
+            "width": 1921,
+            "height": 1921,
+            "originUrl": "https://pic2-cdn.creality.com/crealityCloud/upload/ae8e5a25496e62078c8e89c219c570dd.jpeg",
+            "surl": null
+          }
+        ],
+        "widgetId": "",
+        "widgetName": "",
+        "userInfo": {
+          "userId": 8110653781,
+          "nickName": "Valeria Momo Mattia",
+          "avatar": "https://pic2-cdn.creality.com/avatar/833037fc-7aa6-4488-8893-18b8b4733d6b",
+          "introduction": "We believe in true love, especially when it's 3d printed \u2764\ufe0f\ud83e\udd51\u2728 Do you want to sell prints of our models? \ud83d\ude80 Purchase Commercial Licensing on our Thangs3D and Patreon! \ud83d\udc49 linktr.ee/valeriamomo",
+          "level": 7,
+          "memberLevel": 2,
+          "modelerLevel": 1,
+          "identity": 2,
+          "status": 1,
+          "account": "",
+          "relationship": 0,
+          "blackRelationship": 0
+        },
+        "pricingMethod": 0,
+        "payMethod": 0,
+        "totalPrice": 0,
+        "numOfPayment": 0,
+        "type": 1,
+        "license": "CC BY-NC-ND",
+        "remark": {
+          "id": "",
+          "name": "\u514d\u5ba1\u7528\u6237\u81ea\u52a8\u5ba1\u6838\u901a\u8fc7",
+          "canSlice": false
+        },
+        "downloadCount": 343,
+        "pv": 3563,
+        "printCountTotal": 51,
+        "modelSource": 1,
+        "copyright": 0,
+        "promoCount": 0,
+        "promoPrice": 0,
+        "diffPrice": 0,
+        "rankListItem": null,
+        "blogCount": 0,
+        "realPhotoCount": 0,
+        "printType": [
+          1
+        ],
+        "workRegist": null,
+        "showTag": 0,
+        "maturityRating": "",
+        "model3mfCount": 2,
+        "authModel3mfCount": 1,
+        "total3mfSize": 262707,
+        "activityPrizeInfo": null,
+        "urlAlias": "benchy-glass-shower-towel-hook",
+        "displayVersions": [
+          "cxy-gen2"
+        ],
+        "realStatus": 0,
+        "markItem": {
+          "taskId": "6914523ef4c9c81a8662dab1",
+          "markUid": 2564341598,
+          "markTime": 1762950256,
+          "qualityLevel": 3,
+          "judgments": [
+            1
+          ],
+          "printAttrs": [],
+          "reason": ""
+        },
+        "lastSharedTime": 1746440337,
+        "promoInfo": null,
+        "printUVInfo": null,
+        "printVerified": null,
+        "verifyItem": null,
+        "modelStemItem": null,
+        "isShared": true,
+        "isPay": false,
+        "hasChanged": false,
+        "isLike": false,
+        "isCollection": false,
+        "isPickPrint": false,
+        "isImport": false,
+        "isOriginal": false,
+        "isVip": false,
+        "isCommercial": false,
+        "isCoupons": false,
+        "isInActivity": false,
+        "isExclusive": false,
+        "isModelBasedPrice": false,
+        "isPickModel": false,
+        "isPinned": false
+      },
+      {
+        "id": "6982b73eff4e22d2dc652a14",
+        "shareId": "58501186",
+        "createTime": 1770174270,
+        "userId": 4871458000,
+        "categoryId": "1888",
+        "categoryName": "Miniature Games & Accessories",
+        "groupName": "LOTR Lord of the Rings Benchy Boats COLLECTION",
+        "modelColor": 2,
+        "totalFileSize": 56207379,
+        "modelCount": 1,
+        "uploadSource": 1,
+        "status": 2,
+        "shareCount": 1,
+        "likeCount": 97,
+        "collectionCount": 115,
+        "commentCount": 13,
+        "covers": [
+          {
+            "url": "https://pic2-cdn.creality.com/comp/model/75a808e4f04173042a10d368dc512b53.webp",
+            "type": 2,
+            "width": 1536,
+            "height": 2048,
+            "originUrl": "https://pic2-cdn.creality.com/crealityCloud/common/480f70e4bcc872330eca36794c0b2978.jpeg",
+            "surl": null
+          }
+        ],
+        "appCovers": [
+          {
+            "url": "https://pic2-cdn.creality.com/crealityCloud/upload/e69e4450339b85d7bb006c2595aea190.webp",
+            "type": 0,
+            "width": 1024,
+            "height": 1365,
+            "originUrl": null,
+            "surl": null
+          }
+        ],
+        "pcCovers": [
+          {
+            "url": "https://pic2-cdn.creality.com/crealityCloud/upload/db842ada12379b79b514594e3d2de0d2.webp",
+            "type": 0,
+            "width": 1024,
+            "height": 768,
+            "originUrl": null,
+            "surl": null
+          }
+        ],
+        "editCovers": [
+          {
+            "url": "https://pic2-cdn.creality.com/comp/model/75a808e4f04173042a10d368dc512b53.webp",
+            "type": 2,
+            "width": 1536,
+            "height": 2048,
+            "originUrl": "https://pic2-cdn.creality.com/crealityCloud/common/480f70e4bcc872330eca36794c0b2978.jpeg",
+            "surl": null
+          }
+        ],
+        "widgetId": "",
+        "widgetName": "",
+        "userInfo": {
+          "userId": 4871458000,
+          "nickName": "Millin3dStudio",
+          "avatar": "https://pic2-cdn.creality.com/model/1383e623a62e8e9688847879528d9864.png",
+          "introduction": "",
+          "level": 11,
+          "memberLevel": 2,
+          "modelerLevel": 1,
+          "identity": 2,
+          "status": 1,
+          "account": "",
+          "relationship": 0,
+          "blackRelationship": 0
+        },
+        "pricingMethod": 0,
+        "payMethod": 0,
+        "totalPrice": 0,
+        "numOfPayment": 0,
+        "type": 1,
+        "license": "CXY-SL",
+        "remark": {
+          "id": "",
+          "name": "",
+          "canSlice": false
+        },
+        "downloadCount": 193,
+        "pv": 1300,
+        "printCountTotal": 25,
+        "modelSource": 1,
+        "copyright": 0,
+        "promoCount": 0,
+        "promoPrice": 0,
+        "diffPrice": 0,
+        "rankListItem": null,
+        "blogCount": 1,
+        "realPhotoCount": 0,
+        "printType": [
+          1
+        ],
+        "workRegist": null,
+        "showTag": 0,
+        "maturityRating": "general",
+        "model3mfCount": 2,
+        "authModel3mfCount": 1,
+        "total3mfSize": 56207379,
+        "activityPrizeInfo": null,
+        "urlAlias": "lotr-lord-of-the-rings-benchy-boat-collection",
+        "displayVersions": [
+          "cxy-gen2"
+        ],
+        "realStatus": 0,
+        "markItem": {
+          "taskId": "6982e316ff4e22d2dc66195e",
+          "markUid": 2297759030,
+          "markTime": 1770201552,
+          "qualityLevel": 3,
+          "judgments": [
+            1
+          ],
+          "printAttrs": [],
+          "reason": ""
+        },
+        "lastSharedTime": 1775429329,
+        "promoInfo": null,
+        "printUVInfo": null,
+        "printVerified": null,
+        "verifyItem": null,
+        "modelStemItem": null,
+        "isShared": true,
+        "isPay": false,
+        "hasChanged": false,
+        "isLike": false,
+        "isCollection": false,
+        "isPickPrint": false,
+        "isImport": false,
+        "isOriginal": false,
+        "isVip": false,
+        "isCommercial": false,
+        "isCoupons": false,
+        "isInActivity": false,
+        "isExclusive": false,
+        "isModelBasedPrice": true,
+        "isPickModel": false,
+        "isPinned": false
+      },
+      {
+        "id": "69219ef59ede8e22c7e67d21",
+        "shareId": "23861977",
+        "createTime": 1763811061,
+        "userId": 1559732347,
+        "categoryId": "1645",
+        "categoryName": "Test Models",
+        "groupName": "BENCHY - BOAT - KEYCHAIN AND TEST MODEL",
+        "modelColor": 0,
+        "totalFileSize": 59464851,
+        "modelCount": 6,
+        "uploadSource": 1,
+        "status": 2,
+        "shareCount": 7,
+        "likeCount": 588,
+        "collectionCount": 688,
+        "commentCount": 137,
+        "covers": [
+          {
+            "url": "https://pic2-cdn.creality.com/crealityCloud/common/e897b04b5a91b90044de030abac63b55.jpeg",
+            "type": 2,
+            "width": 1440,
+            "height": 1920,
+            "originUrl": null,
+            "surl": null
+          }
+        ],
+        "appCovers": [
+          {
+            "url": "https://pic2-cdn.creality.com/crealityCloud/upload/2cf38030cd2f66c63e40b4767bd5a1fc.webp",
+            "type": 0,
+            "width": 1440,
+            "height": 1920,
+            "originUrl": null,
+            "surl": null
+          }
+        ],
+        "pcCovers": [
+          {
+            "url": "https://pic2-cdn.creality.com/crealityCloud/upload/ae1f7b60c445018f582f956d57f7f39c.webp",
+            "type": 0,
+            "width": 1440,
+            "height": 1080,
+            "originUrl": null,
+            "surl": null
+          }
+        ],
+        "editCovers": [
+          {
+            "url": "https://pic2-cdn.creality.com/crealityCloud/common/e897b04b5a91b90044de030abac63b55.jpeg",
+            "type": 2,
+            "width": 1440,
+            "height": 1920,
+            "originUrl": null,
+            "surl": null
+          }
+        ],
+        "widgetId": "",
+        "widgetName": "",
+        "userInfo": {
+          "userId": 1559732347,
+          "nickName": "TRXDTH",
+          "avatar": "https://pic2-cdn.creality.com/model/319886c86936b1f2ec0ef46eaa46a541.jpg",
+          "introduction": "Ig: @mkskulls",
+          "level": 9,
+          "memberLevel": 2,
+          "modelerLevel": 1,
+          "identity": 2,
+          "status": 1,
+          "account": "",
+          "relationship": 0,
+          "blackRelationship": 0
+        },
+        "pricingMethod": 0,
+        "payMethod": 0,
+        "totalPrice": 0,
+        "numOfPayment": 0,
+        "type": 1,
+        "license": "CC BY-NC",
+        "remark": {
+          "id": "",
+          "name": "",
+          "canSlice": false
+        },
+        "downloadCount": 8050,
+        "pv": 18413,
+        "printCountTotal": 1544,
+        "modelSource": 1,
+        "copyright": 0,
+        "promoCount": 0,
+        "promoPrice": 0,
+        "diffPrice": 0,
+        "rankListItem": null,
+        "blogCount": 1,
+        "realPhotoCount": 1,
+        "printType": [
+          1
+        ],
+        "workRegist": null,
+        "showTag": 0,
+        "maturityRating": "general",
+        "model3mfCount": 28,
+        "authModel3mfCount": 4,
+        "total3mfSize": 0,
+        "activityPrizeInfo": null,
+        "urlAlias": "big-benchy-decorative-test-boat",
+        "displayVersions": [
+          "cxy-gen2"
+        ],
+        "realStatus": 0,
+        "markItem": {
+          "taskId": "6923f9b59ede8e22c703af95",
+          "markUid": 2999150175,
+          "markTime": 1764059969,
+          "qualityLevel": 2,
+          "judgments": [
+            2
+          ],
+          "printAttrs": [],
+          "reason": ""
+        },
+        "lastSharedTime": 1789691180,
+        "promoInfo": null,
+        "printUVInfo": null,
+        "printVerified": null,
+        "verifyItem": null,
+        "modelStemItem": null,
+        "isShared": true,
+        "isPay": false,
+        "hasChanged": false,
+        "isLike": false,
+        "isCollection": false,
+        "isPickPrint": false,
+        "isImport": false,
+        "isOriginal": false,
+        "isVip": false,
+        "isCommercial": false,
+        "isCoupons": false,
+        "isInActivity": false,
+        "isExclusive": false,
+        "isModelBasedPrice": false,
+        "isPickModel": false,
+        "isPinned": false
+      }
+    ],
+    "count": 1000
+  },
+  "code": 0,
+  "msg": "success"
+}
